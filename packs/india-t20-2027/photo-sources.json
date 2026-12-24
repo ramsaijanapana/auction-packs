@@ -159,6 +159,11 @@
     "author": "Dave Morton",
     "licence": "Public domain"
   },
+  "anshul-kamboj": {
+    "page": "https://commons.wikimedia.org/wiki/File:Anshul_Kamboj.jpg",
+    "author": "JaumeBG",
+    "licence": "CC BY-SA 4.0"
+  },
   "ryan-rickelton": {
     "page": "https://commons.wikimedia.org/wiki/File:2_40_Ryan_Rickleton.jpg",
     "author": "Dave Morton",
@@ -284,6 +289,11 @@
     "author": "President's Secretariat",
     "licence": "GODL-India"
   },
+  "wanindu-hasaranga": {
+    "page": "https://commons.wikimedia.org/wiki/File:Waniya.jpg",
+    "author": "04 ATM 04",
+    "licence": "CC BY-SA 4.0"
+  },
   "david-miller": {
     "page": "https://commons.wikimedia.org/wiki/File:David_Miller_2025_interview_(cropped).png",
     "author": "Michael Sherman",
@@ -319,20 +329,15 @@
     "author": "Dave Morton",
     "licence": "Public domain"
   },
-  "will-o-rourke": {
-    "page": "https://commons.wikimedia.org/wiki/File:2_14_Will_O%27Rourke_mugshot.jpg",
-    "author": "Dave Morton",
-    "licence": "Public domain"
-  },
   "rasikh-salam-dar": {
     "page": "https://commons.wikimedia.org/wiki/File:IG_20231222_080959.jpg",
     "author": "Wani Moomin",
     "licence": "CC BY-SA 4.0"
   },
-  "maheesh-theekshana": {
-    "page": "https://commons.wikimedia.org/wiki/File:Maheesh.jpg",
-    "author": "04 ATM 04",
-    "licence": "CC BY-SA 4.0"
+  "mujeeb-ur-rahman": {
+    "page": "https://commons.wikimedia.org/wiki/File:Mujeeb-ur-Rahman_celebrating_Cropped(2).jpg",
+    "author": "Afghanistan Cricket Board",
+    "licence": "CC BY 3.0"
   },
   "deepak-chahar": {
     "page": "https://commons.wikimedia.org/wiki/File:Deepak_Chahar.jpg",
@@ -374,6 +379,11 @@
     "author": "Charltonkyle",
     "licence": "CC BY-SA 4.0"
   },
+  "rehan-ahmed": {
+    "page": "https://commons.wikimedia.org/wiki/File:3_57_Rehan_Ahmed.jpg",
+    "author": "Dave Morton",
+    "licence": "Public domain"
+  },
   "james-coles": {
     "page": "https://commons.wikimedia.org/wiki/File:2_45_James_Coles_mugshot.jpg",
     "author": "Dave Morton",
@@ -387,6 +397,11 @@
   "tushar-deshpande": {
     "page": "https://commons.wikimedia.org/wiki/File:Tushar_Deshpande.jpg",
     "author": "Dee03",
+    "licence": "CC BY-SA 4.0"
+  },
+  "akash-deep": {
+    "page": "https://commons.wikimedia.org/wiki/File:Akash_Deep.jpg",
+    "author": "JaumeBG",
     "licence": "CC BY-SA 4.0"
   },
   "jaydev-unadkat": {
@@ -424,6 +439,11 @@
     "author": "Kyle Andrews",
     "licence": "CC BY-SA 4.0"
   },
+  "mayank-agarwal": {
+    "page": "https://commons.wikimedia.org/wiki/File:2_38_Agarwal_mugshot.jpg",
+    "author": "Dave Morton",
+    "licence": "Public domain"
+  },
   "karun-nair": {
     "page": "https://commons.wikimedia.org/wiki/File:Karun_nair_With_Rashid_Zirak.jpg",
     "author": "User:Vishu@2008",
@@ -454,11 +474,6 @@
     "author": "Gorav Sharma",
     "licence": "CC BY-SA 4.0"
   },
-  "david-wiese": {
-    "page": "https://commons.wikimedia.org/wiki/File:DAVID_WIESE_(15702924581).jpg",
-    "author": "NAPARAZZI",
-    "licence": "CC BY-SA 2.0"
-  },
   "umesh-yadav": {
     "page": "https://commons.wikimedia.org/wiki/File:Umesh_Yadav.jpg",
     "author": "Dee03",
@@ -488,5 +503,20 @@
     "page": "https://commons.wikimedia.org/wiki/File:Towhid_Hridoy.jpg",
     "author": "Niriho khoka",
     "licence": "CC BY 4.0"
+  },
+  "will-o-rourke": {
+    "page": "https://commons.wikimedia.org/wiki/File:2_14_Will_O%27Rourke_mugshot.jpg",
+    "author": "Dave Morton",
+    "licence": "Public domain"
+  },
+  "maheesh-theekshana": {
+    "page": "https://commons.wikimedia.org/wiki/File:Maheesh.jpg",
+    "author": "04 ATM 04",
+    "licence": "CC BY-SA 4.0"
+  },
+  "david-wiese": {
+    "page": "https://commons.wikimedia.org/wiki/File:DAVID_WIESE_(15702924581).jpg",
+    "author": "NAPARAZZI",
+    "licence": "CC BY-SA 2.0"
   }
 }

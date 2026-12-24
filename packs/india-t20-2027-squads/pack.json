@@ -1000,7 +1000,9 @@
       },
       "prevPrice": 340,
       "prevTeam": "CSK",
-      "note": "21 wickets in 14 matches in the 2026 season."
+      "note": "21 wickets in 14 matches in the 2026 season.",
+      "photo": "photos/anshul-kamboj.webp",
+      "photoCredit": "JaumeBG, CC BY-SA 4.0, via Wikimedia Commons"
     },
     {
       "id": "ryan-rickelton",
@@ -2095,7 +2097,9 @@
         "strikeRate": 129,
         "bowlAvg": 23,
         "economy": 8.4
-      }
+      },
+      "photo": "photos/wanindu-hasaranga.webp",
+      "photoCredit": "04 ATM 04, CC BY-SA 4.0, via Wikimedia Commons"
     },
     {
       "id": "david-miller",
@@ -2583,7 +2587,9 @@
         "form": 67,
         "bowlAvg": 30,
         "economy": 8.1
-      }
+      },
+      "photo": "photos/mujeeb-ur-rahman.webp",
+      "photoCredit": "Afghanistan Cricket Board, CC BY 3.0, via Wikimedia Commons"
     },
     {
       "id": "maheesh-theekshana",
@@ -3134,7 +3140,9 @@
         "strikeRate": 137,
         "bowlAvg": 24,
         "economy": 7.9
-      }
+      },
+      "photo": "photos/rehan-ahmed.webp",
+      "photoCredit": "Dave Morton, Public domain, via Wikimedia Commons"
     },
     {
       "id": "james-coles",
@@ -3385,7 +3393,9 @@
         "economy": 10.1
       },
       "prevTeam": "PBKS",
-      "prevPrice": 320
+      "prevPrice": 320,
+      "photo": "photos/akash-deep.webp",
+      "photoCredit": "JaumeBG, CC BY-SA 4.0, via Wikimedia Commons"
     },
     {
       "id": "aniket-verma",
@@ -3898,7 +3908,9 @@
         "form": 60,
         "batAvg": 22.8,
         "strikeRate": 134
-      }
+      },
+      "photo": "photos/mayank-agarwal.webp",
+      "photoCredit": "Dave Morton, Public domain, via Wikimedia Commons"
     },
     {
       "id": "samant-jakhar",

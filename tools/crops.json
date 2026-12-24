@@ -1,21 +1,23 @@
 {
-  "akash-deep": null,
   "anmolpreet-singh": null,
-  "anshul-kamboj": null,
   "arjun-tendulkar": null,
+  "auqib-nabi": null,
   "ben-duckett": null,
   "ben-dwarshuis": null,
   "bevon-jacobs": null,
+  "blessing-muzarabani": null,
+  "daniel-sams": null,
+  "dasun-shanaka": null,
+  "devdutt-padikkal": null,
   "dhruv-jurel": null,
+  "dilshan-madushanka": null,
   "glenn-phillips": null,
   "keshav-maharaj": null,
-  "mayank-agarwal": null,
-  "mujeeb-ur-rahman": null,
+  "kusal-mendis": null,
   "nathan-smith": null,
   "phil-salt": null,
   "prasidh-krishna": null,
   "rachin-ravindra": null,
-  "rehan-ahmed": null,
   "sameer-rizvi": null,
   "vaibhav-sooryavanshi": {
     "box": [
@@ -23,6 +25,5 @@
       0.2,
       0.78
     ]
-  },
-  "wanindu-hasaranga": null
+  }
 }

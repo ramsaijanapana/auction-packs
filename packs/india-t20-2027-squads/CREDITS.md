@@ -38,6 +38,7 @@ Each photo keeps its own licence. Photos taken by the tools were cropped and mad
 | Ravindra Jadeja | photos/ravindra-jadeja.webp | Prime Minister's Office, GODL-India, via Wikimedia Commons | <https://commons.wikimedia.org/wiki/File:PM_Shri_Narendra_Modi_with_Ravindra_Jadeja_(Cropped).jpg> |
 | Aiden Markram | photos/aiden-markram.webp | Michael Sherman, CC BY 3.0, via Wikimedia Commons | <https://commons.wikimedia.org/wiki/File:Aiden_Markram_interview_after_WTC_final_2025_(cropped).png> |
 | Ben Stokes | photos/ben-stokes.webp | Dave Morton, Public domain, via Wikimedia Commons | <https://commons.wikimedia.org/wiki/File:3_14_Captain_Ben_(cropped)_(cropped).jpg> |
+| Anshul Kamboj | photos/anshul-kamboj.webp | JaumeBG, CC BY-SA 4.0, via Wikimedia Commons | <https://commons.wikimedia.org/wiki/File:Anshul_Kamboj.jpg> |
 | Ryan Rickelton | photos/ryan-rickelton.webp | Dave Morton, Public domain, via Wikimedia Commons | <https://commons.wikimedia.org/wiki/File:2_40_Ryan_Rickleton.jpg> |
 | Mohammed Siraj | photos/mohammed-siraj.webp | Prime Minister's Office, GODL-India, via Wikimedia Commons | <https://commons.wikimedia.org/wiki/File:Prime_Minister_Of_Bharat_Shri_Narendra_Damodardas_Modi_with_Mohammad_Siraj_(cropped).jpg> |
 | Josh Inglis | photos/josh-inglis.webp | EGilham, CC BY-SA 4.0, via Wikimedia Commons | <https://commons.wikimedia.org/wiki/File:RSA_vs_AUS_Day_3-Josh_Inglis_04.jpg> |
@@ -63,6 +64,7 @@ Each photo keeps its own licence. Photos taken by the tools were cropped and mad
 | Shimron Hetmyer | photos/shimron-hetmyer.webp | CRICKETNEXT, CC BY 3.0, via Wikimedia Commons | <https://commons.wikimedia.org/wiki/File:Shimron_Hetmyer.jpg> |
 | Venkatesh Iyer | photos/venkatesh-iyer.webp | Kolkata Knight Riders, CC BY 3.0, via Wikimedia Commons | <https://commons.wikimedia.org/wiki/File:Venkatesh_Iyer.png> |
 | Mohammed Shami | photos/mohammed-shami.webp | President's Secretariat, GODL-India, via Wikimedia Commons | <https://commons.wikimedia.org/wiki/File:Mohammed_Shami_Arjuna_Award_(cropped).jpg> |
+| Wanindu Hasaranga | photos/wanindu-hasaranga.webp | 04 ATM 04, CC BY-SA 4.0, via Wikimedia Commons | <https://commons.wikimedia.org/wiki/File:Waniya.jpg> |
 | David Miller | photos/david-miller.webp | Michael Sherman, CC BY 4.0, via Wikimedia Commons | <https://commons.wikimedia.org/wiki/File:David_Miller_2025_interview_(cropped).png> |
 | Brydon Carse | photos/brydon-carse.webp | Dave Morton, Public domain, via Wikimedia Commons | <https://commons.wikimedia.org/wiki/File:1_24_Brydon_Carse.jpg> |
 | Lockie Ferguson | photos/lockie-ferguson.webp | CRICKETNEXT, CC BY 3.0, via Wikimedia Commons | <https://commons.wikimedia.org/wiki/File:Lockie_Ferguson.jpg> |
@@ -72,6 +74,7 @@ Each photo keeps its own licence. Photos taken by the tools were cropped and mad
 | Dan Lawrence | photos/dan-lawrence.webp | Dave Morton, Public domain, via Wikimedia Commons | <https://commons.wikimedia.org/wiki/File:Dan_Lawrence_May_2026.jpg> |
 | Will O’Rourke | photos/will-o-rourke.webp | Dave Morton, Public domain, via Wikimedia Commons | <https://commons.wikimedia.org/wiki/File:2_14_Will_O%27Rourke_mugshot.jpg> |
 | Rasikh Salam Dar | photos/rasikh-salam-dar.webp | Wani Moomin, CC BY-SA 4.0, via Wikimedia Commons | <https://commons.wikimedia.org/wiki/File:IG_20231222_080959.jpg> |
+| Mujeeb Ur Rahman | photos/mujeeb-ur-rahman.webp | Afghanistan Cricket Board, CC BY 3.0, via Wikimedia Commons | <https://commons.wikimedia.org/wiki/File:Mujeeb-ur-Rahman_celebrating_Cropped(2).jpg> |
 | Maheesh Theekshana | photos/maheesh-theekshana.webp | 04 ATM 04, CC BY-SA 4.0, via Wikimedia Commons | <https://commons.wikimedia.org/wiki/File:Maheesh.jpg> |
 | Deepak Chahar | photos/deepak-chahar.webp | G. D. GOENKA SCHOOL, AGRA, CC BY 3.0, via Wikimedia Commons | <https://commons.wikimedia.org/wiki/File:Deepak_Chahar.jpg> |
 | Suyash Sharma | photos/suyash-sharma.webp | Kolkata Knight Riders, CC BY 3.0, via Wikimedia Commons | <https://commons.wikimedia.org/wiki/File:Suyash_Sharma.png> |
@@ -81,9 +84,11 @@ Each photo keeps its own licence. Photos taken by the tools were cropped and mad
 | Kyle Jamieson | photos/kyle-jamieson.webp | Photographer - David Hollander, CC BY 3.0 nz, via Wikimedia Commons | <https://commons.wikimedia.org/wiki/File:Kyle_Jamieson_2015_(cropped).jpg> |
 | Jack Edwards | photos/jack-edwards.webp | DustyNail, CC BY-SA 4.0, via Wikimedia Commons | <https://commons.wikimedia.org/wiki/File:Jack_Edwards_01_20251017.jpg> |
 | Richard Gleeson | photos/richard-gleeson.webp | Charltonkyle, CC BY-SA 4.0, via Wikimedia Commons | <https://commons.wikimedia.org/wiki/File:Richard_Gleeson.jpg> |
+| Rehan Ahmed | photos/rehan-ahmed.webp | Dave Morton, Public domain, via Wikimedia Commons | <https://commons.wikimedia.org/wiki/File:3_57_Rehan_Ahmed.jpg> |
 | James Coles | photos/james-coles.webp | Dave Morton, Public domain, via Wikimedia Commons | <https://commons.wikimedia.org/wiki/File:2_45_James_Coles_mugshot.jpg> |
 | Taskin Ahmed | photos/taskin-ahmed.webp | Press Information Department, Public domain, via Wikimedia Commons | <https://commons.wikimedia.org/wiki/File:2023-08-05_Prime_Minister_Sheikh_Hasina_presents_Sheikh_Kamal_National_Sports_Council_Award_(PID-0014441)_(cropped).jpg> |
 | Tushar Deshpande | photos/tushar-deshpande.webp | Dee03, CC BY-SA 4.0, via Wikimedia Commons | <https://commons.wikimedia.org/wiki/File:Tushar_Deshpande.jpg> |
+| Akash Deep | photos/akash-deep.webp | JaumeBG, CC BY-SA 4.0, via Wikimedia Commons | <https://commons.wikimedia.org/wiki/File:Akash_Deep.jpg> |
 | Jaydev Unadkat | photos/jaydev-unadkat.webp | Dave Morton, Public domain, via Wikimedia Commons | <https://commons.wikimedia.org/wiki/File:2_09_Jaydev_Unadkat_1.jpg> |
 | Luke Wood | photos/luke-wood.webp | Dave Morton, Public domain, via Wikimedia Commons | <https://commons.wikimedia.org/wiki/File:2_16_Luke_Wood_sequence_(cropped).jpg> |
 | Suryansh Shedge | photos/suryansh-shedge.webp | Unknown author Unknown author, CC BY 4.0, via Wikimedia Commons | <https://commons.wikimedia.org/wiki/File:Suryansh_Shedge.jpg> |
@@ -91,6 +96,7 @@ Each photo keeps its own licence. Photos taken by the tools were cropped and mad
 | Abdul Samad | photos/abdul-samad.webp | SunrisersIPL, CC BY 3.0, via Wikimedia Commons | <https://commons.wikimedia.org/wiki/File:Abdul_Samad.png> |
 | Prithvi Shaw | photos/prithvi-shaw.webp | CRICKETNEXT, CC BY 3.0, via Wikimedia Commons | <https://commons.wikimedia.org/wiki/File:Prithvi_shaw.png> |
 | Reece Topley | photos/reece-topley.webp | Kyle Andrews, CC BY-SA 4.0, via Wikimedia Commons | <https://commons.wikimedia.org/wiki/File:Reece_Topley_(cropped).png> |
+| Mayank Agarwal | photos/mayank-agarwal.webp | Dave Morton, Public domain, via Wikimedia Commons | <https://commons.wikimedia.org/wiki/File:2_38_Agarwal_mugshot.jpg> |
 | Karun Nair | photos/karun-nair.webp | User:Vishu@2008, CC BY-SA 4.0, via Wikimedia Commons | <https://commons.wikimedia.org/wiki/File:Karun_nair_With_Rashid_Zirak.jpg> |
 | Matthew Potts | photos/matthew-potts.webp | Dave Morton, Public domain, via Wikimedia Commons | <https://commons.wikimedia.org/wiki/File:2_14_Matthew_Potts_mugshot.jpg> |
 | Mohammad Nabi | photos/mohammad-nabi.webp | K Popal, CC BY-SA 3.0, via Wikimedia Commons | <https://commons.wikimedia.org/wiki/File:Mohammad_Nabi-Australia.jpg> |
