@@ -1,0 +1,299 @@
+{
+  "$schema": "../schema/pack.schema.json",
+  "format": "auction-pack",
+  "version": 1,
+  "id": "starter-pack",
+  "name": "Starter pack",
+  "author": "Your name",
+  "licence": "CC0-1.0",
+  "description": "Ten made-up teams and twelve made-up players. Copy this folder and change it.",
+  "updated": "2026-12-24",
+  "league": {
+    "name": "Harbour Twenty20",
+    "short": "HT20"
+  },
+  "teams": [
+    {
+      "code": "HBR",
+      "name": "Harbour Herons",
+      "city": "Port Ellery",
+      "primary": "#0f6e6e",
+      "secondary": "#f2d9a0",
+      "mark": "lighthouse"
+    },
+    {
+      "code": "TDL",
+      "name": "Tideline Sailors",
+      "city": "Saltmere",
+      "primary": "#8a3b12",
+      "secondary": "#f4e3c1",
+      "mark": "sealink"
+    },
+    {
+      "code": "ORC",
+      "name": "Orchard Otters",
+      "city": "Applewick",
+      "primary": "#1f6b3a",
+      "secondary": "#f0c75e",
+      "mark": "leaves"
+    },
+    {
+      "code": "IRN",
+      "name": "Iron Span Rams",
+      "city": "Fordham Cross",
+      "primary": "#44546a",
+      "secondary": "#e0a458",
+      "mark": "bridge"
+    },
+    {
+      "code": "PRL",
+      "name": "Pearl Divers",
+      "city": "Coral Haven",
+      "primary": "#2e4a8c",
+      "secondary": "#e8e4da",
+      "mark": "pearl"
+    },
+    {
+      "code": "RMP",
+      "name": "Rampart Foxes",
+      "city": "Castleby",
+      "primary": "#8c4a2f",
+      "secondary": "#f1d3b3",
+      "mark": "fort"
+    },
+    {
+      "code": "HRV",
+      "name": "Harvest Larks",
+      "city": "Millbrook",
+      "primary": "#8a6d0b",
+      "secondary": "#fff1c2",
+      "mark": "wheat"
+    },
+    {
+      "code": "STW",
+      "name": "Stonewell Geckos",
+      "city": "Deepford",
+      "primary": "#2f6f5e",
+      "secondary": "#d9c6a0",
+      "mark": "stepwell"
+    },
+    {
+      "code": "BLM",
+      "name": "Bloom Kingfishers",
+      "city": "Larkspur",
+      "primary": "#7d2b5c",
+      "secondary": "#f3c9dd",
+      "mark": "flower"
+    },
+    {
+      "code": "ARC",
+      "name": "Archway Badgers",
+      "city": "Northgate",
+      "primary": "#3d3f5c",
+      "secondary": "#c9d6ea",
+      "mark": "arch"
+    }
+  ],
+  "players": [
+    {
+      "id": "arlen-voss",
+      "name": "Arlen Voss",
+      "role": "BAT",
+      "country": "Brightland",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 51,
+        "form": 82,
+        "batAvg": 31.2,
+        "strikeRate": 144
+      },
+      "prevTeam": "HBR",
+      "prevPrice": 400
+    },
+    {
+      "id": "pim-harrowgate",
+      "name": "Pim Harrowgate",
+      "role": "FAST",
+      "country": "Homeland",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 150,
+      "stats": {
+        "matches": 49,
+        "form": 78,
+        "bowlAvg": 28.5,
+        "economy": 8.1
+      },
+      "prevTeam": "TDL",
+      "prevPrice": 300
+    },
+    {
+      "id": "tavi-orendel",
+      "name": "Tavi Orendel",
+      "role": "AR",
+      "country": "Homeland",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 50,
+        "form": 80,
+        "batAvg": 30.4,
+        "strikeRate": 142,
+        "bowlAvg": 28.0,
+        "economy": 8.0
+      },
+      "prevTeam": "ORC",
+      "prevPrice": 400
+    },
+    {
+      "id": "niko-fennimore",
+      "name": "Niko Fennimore",
+      "role": "WK",
+      "country": "Homeland",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 100,
+      "stats": {
+        "matches": 46,
+        "form": 72,
+        "batAvg": 27.4,
+        "strikeRate": 134
+      },
+      "prevTeam": "IRN",
+      "prevPrice": 200
+    },
+    {
+      "id": "soren-quillby",
+      "name": "Soren Quillby",
+      "role": "SPIN",
+      "country": "Westmark",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 100,
+      "stats": {
+        "matches": 47,
+        "form": 74,
+        "bowlAvg": 29.5,
+        "economy": 8.3
+      },
+      "prevTeam": "PRL",
+      "prevPrice": 200
+    },
+    {
+      "id": "jory-lantwell",
+      "name": "Jory Lantwell",
+      "role": "BAT",
+      "country": "Homeland",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 37,
+        "form": 55,
+        "batAvg": 20.9,
+        "strikeRate": 117
+      },
+      "prevTeam": "RMP",
+      "prevPrice": 60
+    },
+    {
+      "id": "bram-ockerby",
+      "name": "Bram Ockerby",
+      "role": "FAST",
+      "country": "Westmark",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 75,
+      "stats": {
+        "matches": 43,
+        "form": 66,
+        "bowlAvg": 31.5,
+        "economy": 8.7
+      },
+      "prevTeam": "HRV",
+      "prevPrice": 150
+    },
+    {
+      "id": "elio-marrowind",
+      "name": "Elio Marrowind",
+      "role": "AR",
+      "country": "Homeland",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 40,
+      "stats": {
+        "matches": 39,
+        "form": 58,
+        "batAvg": 22.0,
+        "strikeRate": 120,
+        "bowlAvg": 33.5,
+        "economy": 9.1
+      },
+      "prevTeam": "STW",
+      "prevPrice": 80
+    },
+    {
+      "id": "cassian-thorle",
+      "name": "Cassian Thorle",
+      "role": "SPIN",
+      "country": "Homeland",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 75,
+      "stats": {
+        "matches": 41,
+        "form": 63,
+        "bowlAvg": 32.2,
+        "economy": 8.8
+      }
+    },
+    {
+      "id": "rune-aldergate",
+      "name": "Rune Aldergate",
+      "role": "WK",
+      "country": "Brightland",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 50,
+      "stats": {
+        "matches": 40,
+        "form": 60,
+        "batAvg": 22.8,
+        "strikeRate": 122
+      }
+    },
+    {
+      "id": "dario-penhallow",
+      "name": "Dario Penhallow",
+      "role": "BAT",
+      "country": "Homeland",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 125,
+      "stats": {
+        "matches": 45,
+        "form": 70,
+        "batAvg": 26.6,
+        "strikeRate": 132
+      }
+    },
+    {
+      "id": "ivo-strandmoor",
+      "name": "Ivo Strandmoor",
+      "role": "FAST",
+      "country": "Homeland",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 34,
+        "form": 48,
+        "bowlAvg": 36.0,
+        "economy": 9.6
+      }
+    }
+  ]
+}

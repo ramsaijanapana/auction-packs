@@ -1,0 +1,4 @@
+node_modules/
+photo-report.md
+*.tmp
+.cache/

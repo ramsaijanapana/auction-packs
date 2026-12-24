@@ -1,0 +1,12 @@
+{
+  "name": "auction-packs",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "check": "node tools/check.mjs",
+    "photos": "node tools/photos.mjs",
+    "test": "node --test tools/test/*.test.mjs"
+  },
+  "devDependencies": { "sharp": "^0.34.0" }
+}

@@ -1,0 +1,57 @@
+# Started by hand. Needs "Allow GitHub Actions to create and approve pull requests" (Settings, Actions, General).
+name: Fetch photos
+on:
+  workflow_dispatch:
+    inputs:
+      pack:
+        description: Pack id (empty for all packs)
+        required: false
+      limit:
+        description: Most players to look up (empty for all)
+        required: false
+      dry_run:
+        description: Only report, change nothing
+        type: boolean
+        default: false
+permissions:
+  contents: write
+  pull-requests: write
+concurrency: photos
+jobs:
+  photos:
+    runs-on: ubuntu-latest
+    env:
+      PACK: ${{ inputs.pack }}
+      LIMIT: ${{ inputs.limit }}
+      DRY_RUN: ${{ inputs.dry_run }}
+      PHOTOS_USER_AGENT: auction-packs-photo-tool/1.0 (${{ github.server_url }}/${{ github.repository }})
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-audit --no-fund
+      - name: Fetch
+        run: |
+          args=()
+          if [ -n "$PACK" ]; then args+=(--pack "$PACK"); fi
+          if [ -n "$LIMIT" ]; then args+=(--limit "$LIMIT"); fi
+          if [ "$DRY_RUN" = true ]; then args+=(--dry-run); fi
+          node tools/photos.mjs "${args[@]}"
+          cat photo-report.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Open a pull request
+        if: ${{ !inputs.dry_run }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          node tools/check.mjs
+          if [ -z "$(git status --porcelain)" ]; then echo "Nothing new."; exit 0; fi
+          branch="photos/run-$GITHUB_RUN_ID"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$branch"
+          git add packs index.json
+          git commit -m "Add player photos from Wikimedia Commons"
+          git push origin "$branch"
+          head -c 60000 photo-report.md > body.tmp
+          gh pr create --base "$GITHUB_REF_NAME" --head "$branch" --title "Add player photos" --body-file body.tmp

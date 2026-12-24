@@ -1,0 +1,30 @@
+{
+  "format": "auction-pack-index",
+  "version": 1,
+  "packs": [
+    {
+      "id": "india-t20-2027",
+      "name": "India Twenty20 2027 (unofficial)",
+      "author": "auction-packs contributors",
+      "licence": "CC0-1.0",
+      "description": "Unofficial: not connected with any league, team or player. Squads with their retentions and released players before the 2027 season auction; figures are rounded estimates.",
+      "updated": "2026-12-24",
+      "players": 361,
+      "photos": 98,
+      "bytes": 2277580,
+      "url": "zips/india-t20-2027.zip"
+    },
+    {
+      "id": "india-t20-2027-squads",
+      "name": "India Twenty20 2027, squads after the auction (unofficial)",
+      "author": "auction-packs contributors",
+      "licence": "CC0-1.0",
+      "description": "Unofficial: not connected with any league, team or player. All ten squads after the December 2026 auction with what each player costs, and the players nobody bought. Figures are rounded estimates.",
+      "updated": "2026-12-24",
+      "players": 361,
+      "photos": 98,
+      "bytes": 2275729,
+      "url": "zips/india-t20-2027-squads.zip"
+    }
+  ]
+}

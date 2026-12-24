@@ -1,0 +1,6571 @@
+{
+  "$schema": "../../schema/pack.schema.json",
+  "format": "auction-pack",
+  "version": 1,
+  "id": "india-t20-2027",
+  "name": "India Twenty20 2027 (unofficial)",
+  "author": "auction-packs contributors",
+  "licence": "CC0-1.0",
+  "description": "Unofficial: not connected with any league, team or player. Squads with their retentions and released players before the 2027 season auction; figures are rounded estimates.",
+  "updated": "2026-12-24",
+  "league": {
+    "name": "India Twenty20",
+    "short": "T20"
+  },
+  "teams": [
+    {
+      "code": "CSK",
+      "name": "Chennai Super Kings",
+      "city": "Chennai",
+      "primary": "#0f6e6e",
+      "secondary": "#f2d9a0",
+      "mark": "lighthouse"
+    },
+    {
+      "code": "MI",
+      "name": "Mumbai Indians",
+      "city": "Mumbai",
+      "primary": "#8a3b12",
+      "secondary": "#f4e3c1",
+      "mark": "sealink"
+    },
+    {
+      "code": "RCB",
+      "name": "Royal Challengers Bengaluru",
+      "city": "Bengaluru",
+      "primary": "#1f6b3a",
+      "secondary": "#f0c75e",
+      "mark": "leaves"
+    },
+    {
+      "code": "KKR",
+      "name": "Kolkata Knight Riders",
+      "city": "Kolkata",
+      "primary": "#44546a",
+      "secondary": "#e0a458",
+      "mark": "bridge"
+    },
+    {
+      "code": "SRH",
+      "name": "Sunrisers Hyderabad",
+      "city": "Hyderabad",
+      "primary": "#2e4a8c",
+      "secondary": "#e8e4da",
+      "mark": "pearl"
+    },
+    {
+      "code": "RR",
+      "name": "Rajasthan Royals",
+      "city": "Jaipur",
+      "primary": "#7a2e24",
+      "secondary": "#f1d3b3",
+      "mark": "fort"
+    },
+    {
+      "code": "PBKS",
+      "name": "Punjab Kings",
+      "city": "Mullanpur",
+      "primary": "#8a6d0b",
+      "secondary": "#fff1c2",
+      "mark": "wheat"
+    },
+    {
+      "code": "GT",
+      "name": "Gujarat Titans",
+      "city": "Ahmedabad",
+      "primary": "#2f6f5e",
+      "secondary": "#d9c6a0",
+      "mark": "stepwell"
+    },
+    {
+      "code": "LSG",
+      "name": "Lucknow Super Giants",
+      "city": "Lucknow",
+      "primary": "#7d2b5c",
+      "secondary": "#f3c9dd",
+      "mark": "flower"
+    },
+    {
+      "code": "DC",
+      "name": "Delhi Capitals",
+      "city": "Delhi",
+      "primary": "#3d3f5c",
+      "secondary": "#c9d6ea",
+      "mark": "arch"
+    }
+  ],
+  "players": [
+    {
+      "id": "jasprit-bumrah",
+      "name": "Jasprit Bumrah",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 160,
+        "form": 95,
+        "bowlAvg": 22.3,
+        "economy": 7.3
+      },
+      "prevPrice": 1800,
+      "prevTeam": "MI",
+      "note": "More than 180 league wickets, all for one franchise.",
+      "photo": "photos/jasprit-bumrah.webp",
+      "photoCredit": "Prime Minister's Office, GODL-India, via Wikimedia Commons"
+    },
+    {
+      "id": "vaibhav-sooryavanshi",
+      "name": "Vaibhav Sooryavanshi",
+      "role": "BAT",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 100,
+      "stats": {
+        "matches": 23,
+        "form": 93,
+        "batAvg": 44,
+        "strikeRate": 228
+      },
+      "prevPrice": 110,
+      "prevTeam": "RR",
+      "note": "776 runs, the most of the 2026 season.",
+      "photo": "photos/vaibhav-sooryavanshi.webp",
+      "photoCredit": "Prime Minister's Office, GODL-India, via Wikimedia Commons"
+    },
+    {
+      "id": "abhishek-sharma",
+      "name": "Abhishek Sharma",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 92,
+        "form": 92,
+        "batAvg": 29.8,
+        "strikeRate": 173,
+        "bowlAvg": 38,
+        "economy": 9
+      },
+      "prevPrice": 1400,
+      "prevTeam": "SRH",
+      "note": "563 runs at a strike rate above 200 in the 2026 season."
+    },
+    {
+      "id": "virat-kohli",
+      "name": "Virat Kohli",
+      "role": "BAT",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 283,
+        "form": 90,
+        "batAvg": 40.2,
+        "strikeRate": 134
+      },
+      "prevPrice": 2100,
+      "prevTeam": "RCB",
+      "note": "The highest run-scorer in league history.",
+      "photo": "photos/virat-kohli.webp",
+      "photoCredit": "Prime Minister's Office, GODL-India, via Wikimedia Commons"
+    },
+    {
+      "id": "heinrich-klaasen",
+      "name": "Heinrich Klaasen",
+      "role": "WK",
+      "country": "South Africa",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 64,
+        "form": 90,
+        "batAvg": 41.8,
+        "strikeRate": 168
+      },
+      "prevPrice": 2300,
+      "prevTeam": "SRH",
+      "note": "624 runs in the 2026 season."
+    },
+    {
+      "id": "shubman-gill",
+      "name": "Shubman Gill",
+      "role": "BAT",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 134,
+        "form": 90,
+        "batAvg": 40.2,
+        "strikeRate": 141
+      },
+      "prevPrice": 1650,
+      "prevTeam": "GT",
+      "note": "732 runs in the 2026 season.",
+      "photo": "photos/shubman-gill.webp",
+      "photoCredit": "Bollywood Hungama, CC BY 3.0, via Wikimedia Commons"
+    },
+    {
+      "id": "sunil-narine",
+      "name": "Sunil Narine",
+      "role": "AR",
+      "country": "West Indies",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 203,
+        "form": 89,
+        "batAvg": 17.2,
+        "strikeRate": 166,
+        "bowlAvg": 25.3,
+        "economy": 6.8
+      },
+      "prevPrice": 1200,
+      "prevTeam": "KKR",
+      "note": "Best economy rate of the 2026 season among bowlers with 15 wickets.",
+      "photo": "photos/sunil-narine.webp",
+      "photoCredit": "Kolkata Knight Riders - Official, CC BY 3.0, via Wikimedia Commons"
+    },
+    {
+      "id": "kagiso-rabada",
+      "name": "Kagiso Rabada",
+      "role": "FAST",
+      "country": "South Africa",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 101,
+        "form": 89,
+        "bowlAvg": 22.4,
+        "economy": 8.8
+      },
+      "marquee": true,
+      "prevPrice": 1075,
+      "prevTeam": "GT",
+      "note": "Top wicket-taker in 2026 with 29 wickets.",
+      "photo": "photos/kagiso-rabada.webp",
+      "photoCredit": "EGilham, CC BY-SA 4.0, via Wikimedia Commons"
+    },
+    {
+      "id": "sai-sudharsan",
+      "name": "Sai Sudharsan",
+      "role": "BAT",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 57,
+        "form": 89,
+        "batAvg": 48.5,
+        "strikeRate": 151
+      },
+      "prevPrice": 850,
+      "prevTeam": "GT",
+      "note": "Top run-scorer in 2025; 722 runs in 2026."
+    },
+    {
+      "id": "varun-chakaravarthy",
+      "name": "Varun Chakaravarthy",
+      "role": "SPIN",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 98,
+        "form": 88,
+        "bowlAvg": 24,
+        "economy": 7.6
+      },
+      "prevPrice": 1200,
+      "prevTeam": "KKR"
+    },
+    {
+      "id": "ishan-kishan",
+      "name": "Ishan Kishan",
+      "role": "WK",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 134,
+        "form": 87,
+        "batAvg": 30.4,
+        "strikeRate": 143
+      },
+      "prevPrice": 1125,
+      "prevTeam": "SRH",
+      "photo": "photos/ishan-kishan.webp",
+      "photoCredit": "Tata Ipl 2022, CC BY 3.0, via Wikimedia Commons"
+    },
+    {
+      "id": "yashasvi-jaiswal",
+      "name": "Yashasvi Jaiswal",
+      "role": "BAT",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 83,
+        "form": 87,
+        "batAvg": 34.4,
+        "strikeRate": 153
+      },
+      "prevPrice": 1800,
+      "prevTeam": "RR",
+      "photo": "photos/yashasvi-jaiswal.webp",
+      "photoCredit": "Prime Minister's Office, GODL-India, via Wikimedia Commons"
+    },
+    {
+      "id": "jofra-archer",
+      "name": "Jofra Archer",
+      "role": "FAST",
+      "country": "England",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 68,
+        "form": 87,
+        "bowlAvg": 25.4,
+        "economy": 8
+      },
+      "marquee": true,
+      "prevPrice": 1250,
+      "prevTeam": "RR",
+      "note": "25 wickets in the 2026 season.",
+      "photo": "photos/jofra-archer.webp",
+      "photoCredit": "BBC News اردو, CC BY 3.0, via Wikimedia Commons"
+    },
+    {
+      "id": "shreyas-iyer",
+      "name": "Shreyas Iyer",
+      "role": "BAT",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 146,
+        "form": 87,
+        "batAvg": 34.6,
+        "strikeRate": 138
+      },
+      "prevPrice": 2675,
+      "prevTeam": "PBKS",
+      "note": "Has captained three franchises to a league final.",
+      "photo": "photos/shreyas-iyer.webp",
+      "photoCredit": "https://www.bollywoodhungama.com, CC BY 3.0, via Wikimedia Commons"
+    },
+    {
+      "id": "kl-rahul",
+      "name": "KL Rahul",
+      "role": "WK",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 159,
+        "form": 87,
+        "batAvg": 46,
+        "strikeRate": 139
+      },
+      "marquee": true,
+      "prevPrice": 1400,
+      "prevTeam": "DC",
+      "note": "593 runs in the 2026 season.",
+      "photo": "photos/kl-rahul.webp",
+      "photoCredit": "Bollywood Hungama, CC BY 3.0, via Wikimedia Commons"
+    },
+    {
+      "id": "sanju-samson",
+      "name": "Sanju Samson",
+      "role": "WK",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 190,
+        "form": 86,
+        "batAvg": 31.4,
+        "strikeRate": 141
+      },
+      "prevPrice": 1800,
+      "prevTeam": "CSK",
+      "note": "Moved from Rajasthan Royals before the 2026 season.",
+      "photo": "photos/sanju-samson.webp",
+      "photoCredit": "Prime Minister's Office, GODL-India, via Wikimedia Commons"
+    },
+    {
+      "id": "arshdeep-singh",
+      "name": "Arshdeep Singh",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 96,
+        "form": 86,
+        "bowlAvg": 26.6,
+        "economy": 9.1
+      },
+      "marquee": true,
+      "prevPrice": 1800,
+      "prevTeam": "MI",
+      "note": "Traded from Punjab Kings in a swap for Hardik Pandya.",
+      "photo": "photos/arshdeep-singh.webp",
+      "photoCredit": "Prime Minister's Office, GODL-India, via Wikimedia Commons"
+    },
+    {
+      "id": "josh-hazlewood",
+      "name": "Josh Hazlewood",
+      "role": "FAST",
+      "country": "Australia",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 50,
+        "form": 86,
+        "bowlAvg": 20.8,
+        "economy": 8.2
+      },
+      "marquee": true,
+      "prevPrice": 1250,
+      "prevTeam": "RCB",
+      "photo": "photos/josh-hazlewood.webp",
+      "photoCredit": "EGilham, CC BY-SA 4.0, via Wikimedia Commons"
+    },
+    {
+      "id": "phil-salt",
+      "name": "Phil Salt",
+      "role": "WK",
+      "country": "England",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 46,
+        "form": 86,
+        "batAvg": 35.2,
+        "strikeRate": 173
+      },
+      "prevPrice": 1150,
+      "prevTeam": "RCB"
+    },
+    {
+      "id": "rajat-patidar",
+      "name": "Rajat Patidar",
+      "role": "BAT",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 56,
+        "form": 86,
+        "batAvg": 34.5,
+        "strikeRate": 168
+      },
+      "prevPrice": 1100,
+      "prevTeam": "RCB",
+      "note": "Captained the title wins of 2025 and 2026."
+    },
+    {
+      "id": "suryakumar-yadav",
+      "name": "Suryakumar Yadav",
+      "role": "BAT",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 180,
+        "form": 85,
+        "batAvg": 34.8,
+        "strikeRate": 149
+      },
+      "prevPrice": 1635,
+      "prevTeam": "MI",
+      "photo": "photos/suryakumar-yadav.webp",
+      "photoCredit": "Prime Minister's Office, GODL-India, via Wikimedia Commons"
+    },
+    {
+      "id": "bhuvneshwar-kumar",
+      "name": "Bhuvneshwar Kumar",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 206,
+        "form": 85,
+        "bowlAvg": 26.6,
+        "economy": 7.7
+      },
+      "marquee": true,
+      "prevPrice": 1075,
+      "prevTeam": "RCB",
+      "note": "28 wickets in the 2026 season.",
+      "photo": "photos/bhuvneshwar-kumar.webp",
+      "photoCredit": "Akshayparmar.gu, CC BY-SA 4.0, via Wikimedia Commons"
+    },
+    {
+      "id": "noor-ahmad",
+      "name": "Noor Ahmad",
+      "role": "SPIN",
+      "country": "Afghanistan",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 50,
+        "form": 84,
+        "bowlAvg": 22.4,
+        "economy": 8.2
+      },
+      "prevPrice": 1000,
+      "prevTeam": "CSK",
+      "note": "Left-arm wrist spin."
+    },
+    {
+      "id": "matheesha-pathirana",
+      "name": "Matheesha Pathirana",
+      "role": "FAST",
+      "country": "Sri Lanka",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 40,
+        "form": 84,
+        "bowlAvg": 22.8,
+        "economy": 8.9
+      },
+      "marquee": true,
+      "prevPrice": 1800,
+      "released": true,
+      "prevTeam": "KKR",
+      "note": "Slinging yorker specialist at the death."
+    },
+    {
+      "id": "rashid-khan",
+      "name": "Rashid Khan",
+      "role": "SPIN",
+      "country": "Afghanistan",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 153,
+        "form": 84,
+        "bowlAvg": 24.2,
+        "economy": 7.3
+      },
+      "prevPrice": 1800,
+      "prevTeam": "GT",
+      "photo": "photos/rashid-khan.webp",
+      "photoCredit": "Afghanistan Cricket Board, CC BY 3.0, via Wikimedia Commons"
+    },
+    {
+      "id": "jos-buttler",
+      "name": "Jos Buttler",
+      "role": "WK",
+      "country": "England",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 138,
+        "form": 84,
+        "batAvg": 39.6,
+        "strikeRate": 150
+      },
+      "marquee": true,
+      "prevPrice": 1575,
+      "prevTeam": "GT",
+      "photo": "photos/jos-buttler.webp",
+      "photoCredit": "Number 10, CC BY 2.0, via Wikimedia Commons"
+    },
+    {
+      "id": "tilak-varma",
+      "name": "Tilak Varma",
+      "role": "BAT",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 68,
+        "form": 83,
+        "batAvg": 36.8,
+        "strikeRate": 145
+      },
+      "prevPrice": 800,
+      "prevTeam": "MI",
+      "photo": "photos/tilak-varma.webp",
+      "photoCredit": "Buchi Babu Sana, CC BY 4.0, via Wikimedia Commons"
+    },
+    {
+      "id": "finn-allen",
+      "name": "Finn Allen",
+      "role": "BAT",
+      "country": "New Zealand",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 12,
+        "form": 83,
+        "batAvg": 28,
+        "strikeRate": 171
+      },
+      "prevPrice": 200,
+      "prevTeam": "KKR"
+    },
+    {
+      "id": "axar-patel",
+      "name": "Axar Patel",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 176,
+        "form": 83,
+        "batAvg": 22.6,
+        "strikeRate": 134,
+        "bowlAvg": 30.8,
+        "economy": 7.3
+      },
+      "prevPrice": 1650,
+      "prevTeam": "DC",
+      "photo": "photos/axar-patel.webp",
+      "photoCredit": "Prime Minister's Office, GODL-India, via Wikimedia Commons"
+    },
+    {
+      "id": "ruturaj-gaikwad",
+      "name": "Ruturaj Gaikwad",
+      "role": "BAT",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 84,
+        "form": 82,
+        "batAvg": 39.8,
+        "strikeRate": 137
+      },
+      "prevPrice": 1800,
+      "prevTeam": "CSK",
+      "note": "Top run-scorer of the 2021 season.",
+      "photo": "photos/ruturaj-gaikwad.webp",
+      "photoCredit": "Prime Minister's Office, GODL-India, via Wikimedia Commons"
+    },
+    {
+      "id": "tim-david",
+      "name": "Tim David",
+      "role": "BAT",
+      "country": "Australia",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 64,
+        "form": 82,
+        "batAvg": 32.5,
+        "strikeRate": 177
+      },
+      "prevPrice": 300,
+      "prevTeam": "RCB"
+    },
+    {
+      "id": "cameron-green",
+      "name": "Cameron Green",
+      "role": "AR",
+      "country": "Australia",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 42,
+        "form": 82,
+        "batAvg": 37,
+        "strikeRate": 151,
+        "bowlAvg": 40,
+        "economy": 9.3
+      },
+      "prevPrice": 2520,
+      "prevTeam": "KKR",
+      "note": "The most expensive overseas signing of the 2026 auction.",
+      "photo": "photos/cameron-green.webp",
+      "photoCredit": "EGilham, CC BY-SA 4.0, via Wikimedia Commons"
+    },
+    {
+      "id": "pat-cummins",
+      "name": "Pat Cummins",
+      "role": "FAST",
+      "country": "Australia",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 78,
+        "form": 82,
+        "bowlAvg": 30.5,
+        "economy": 8.9
+      },
+      "marquee": true,
+      "prevPrice": 1800,
+      "prevTeam": "SRH",
+      "photo": "photos/pat-cummins.webp",
+      "photoCredit": "EGilham, CC BY-SA 4.0, via Wikimedia Commons"
+    },
+    {
+      "id": "hardik-pandya",
+      "name": "Hardik Pandya",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 162,
+        "form": 82,
+        "batAvg": 28.4,
+        "strikeRate": 146,
+        "bowlAvg": 32.6,
+        "economy": 9.2
+      },
+      "marquee": true,
+      "prevPrice": 1800,
+      "prevTeam": "PBKS",
+      "note": "Traded from Mumbai Indians in a swap for Arshdeep Singh.",
+      "photo": "photos/hardik-pandya.webp",
+      "photoCredit": "Prime Minister's Office, GODL-India, via Wikimedia Commons"
+    },
+    {
+      "id": "prabhsimran-singh",
+      "name": "Prabhsimran Singh",
+      "role": "WK",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 100,
+      "stats": {
+        "matches": 64,
+        "form": 82,
+        "batAvg": 30.6,
+        "strikeRate": 156
+      },
+      "prevPrice": 400,
+      "prevTeam": "PBKS",
+      "note": "510 runs in the 2026 season."
+    },
+    {
+      "id": "cooper-connolly",
+      "name": "Cooper Connolly",
+      "role": "AR",
+      "country": "Australia",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 100,
+      "stats": {
+        "matches": 13,
+        "form": 82,
+        "batAvg": 41,
+        "strikeRate": 163,
+        "bowlAvg": 33,
+        "economy": 8.4
+      },
+      "prevPrice": 300,
+      "prevTeam": "PBKS",
+      "note": "491 runs in his first league season.",
+      "photo": "photos/cooper-connolly.webp",
+      "photoCredit": "EGilham, CC BY-SA 4.0, via Wikimedia Commons"
+    },
+    {
+      "id": "kuldeep-yadav",
+      "name": "Kuldeep Yadav",
+      "role": "SPIN",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 109,
+        "form": 82,
+        "bowlAvg": 27.2,
+        "economy": 8.2
+      },
+      "marquee": true,
+      "prevPrice": 1325,
+      "prevTeam": "LSG",
+      "note": "Traded from Delhi Capitals in the swap for Rishabh Pant.",
+      "photo": "photos/kuldeep-yadav.webp",
+      "photoCredit": "Prime Minister's Office, GODL-India, via Wikimedia Commons"
+    },
+    {
+      "id": "nicholas-pooran",
+      "name": "Nicholas Pooran",
+      "role": "WK",
+      "country": "West Indies",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 103,
+        "form": 81,
+        "batAvg": 32.2,
+        "strikeRate": 164
+      },
+      "prevPrice": 2100,
+      "prevTeam": "LSG",
+      "note": "More than 150 league sixes."
+    },
+    {
+      "id": "shivam-dube",
+      "name": "Shivam Dube",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 92,
+        "form": 80,
+        "batAvg": 30.2,
+        "strikeRate": 141,
+        "bowlAvg": 38,
+        "economy": 9.9
+      },
+      "prevPrice": 1200,
+      "prevTeam": "CSK",
+      "photo": "photos/shivam-dube.webp",
+      "photoCredit": "Prime Minister's Office, GODL-India, via Wikimedia Commons"
+    },
+    {
+      "id": "dewald-brevis",
+      "name": "Dewald Brevis",
+      "role": "BAT",
+      "country": "South Africa",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 29,
+        "form": 80,
+        "batAvg": 28.1,
+        "strikeRate": 160
+      },
+      "prevPrice": 220,
+      "prevTeam": "CSK"
+    },
+    {
+      "id": "rohit-sharma",
+      "name": "Rohit Sharma",
+      "role": "BAT",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 285,
+        "form": 80,
+        "batAvg": 29.8,
+        "strikeRate": 133
+      },
+      "marquee": true,
+      "prevPrice": 1630,
+      "prevTeam": "MI",
+      "note": "Led the side to five titles.",
+      "photo": "photos/rohit-sharma.webp",
+      "photoCredit": "Prime Minister's Office, GODL-India, via Wikimedia Commons"
+    },
+    {
+      "id": "rinku-singh",
+      "name": "Rinku Singh",
+      "role": "BAT",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 72,
+        "form": 80,
+        "batAvg": 31.4,
+        "strikeRate": 146
+      },
+      "prevPrice": 1300,
+      "prevTeam": "KKR",
+      "photo": "photos/rinku-singh.webp",
+      "photoCredit": "Unknown author Unknown author, CC0, via Wikimedia Commons"
+    },
+    {
+      "id": "ravindra-jadeja",
+      "name": "Ravindra Jadeja",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 268,
+        "form": 80,
+        "batAvg": 27.8,
+        "strikeRate": 130,
+        "bowlAvg": 30.6,
+        "economy": 7.7
+      },
+      "marquee": true,
+      "prevPrice": 1400,
+      "prevTeam": "RR",
+      "note": "Returned to Rajasthan, his first league side, in 2026.",
+      "photo": "photos/ravindra-jadeja.webp",
+      "photoCredit": "Prime Minister's Office, GODL-India, via Wikimedia Commons"
+    },
+    {
+      "id": "aiden-markram",
+      "name": "Aiden Markram",
+      "role": "BAT",
+      "country": "South Africa",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 71,
+        "form": 80,
+        "batAvg": 32.3,
+        "strikeRate": 139
+      },
+      "prevPrice": 200,
+      "prevTeam": "LSG",
+      "photo": "photos/aiden-markram.webp",
+      "photoCredit": "Michael Sherman, CC BY 3.0, via Wikimedia Commons"
+    },
+    {
+      "id": "ben-stokes",
+      "name": "Ben Stokes",
+      "role": "AR",
+      "country": "England",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 45,
+        "form": 80,
+        "batAvg": 24.6,
+        "strikeRate": 134,
+        "bowlAvg": 34.8,
+        "economy": 8.6
+      },
+      "marquee": true,
+      "note": "Last played in the league in 2023.",
+      "photo": "photos/ben-stokes.webp",
+      "photoCredit": "Dave Morton, Public domain, via Wikimedia Commons"
+    },
+    {
+      "id": "anshul-kamboj",
+      "name": "Anshul Kamboj",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 100,
+      "stats": {
+        "matches": 25,
+        "form": 79,
+        "bowlAvg": 23.8,
+        "economy": 9.6
+      },
+      "prevPrice": 340,
+      "prevTeam": "CSK",
+      "note": "21 wickets in 14 matches in the 2026 season."
+    },
+    {
+      "id": "ryan-rickelton",
+      "name": "Ryan Rickelton",
+      "role": "WK",
+      "country": "South Africa",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 100,
+      "stats": {
+        "matches": 26,
+        "form": 79,
+        "batAvg": 33.5,
+        "strikeRate": 158
+      },
+      "prevPrice": 100,
+      "prevTeam": "MI",
+      "photo": "photos/ryan-rickelton.webp",
+      "photoCredit": "Dave Morton, Public domain, via Wikimedia Commons"
+    },
+    {
+      "id": "dhruv-jurel",
+      "name": "Dhruv Jurel",
+      "role": "WK",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 150,
+      "stats": {
+        "matches": 71,
+        "form": 79,
+        "batAvg": 30.5,
+        "strikeRate": 154
+      },
+      "prevPrice": 1400,
+      "prevTeam": "RR",
+      "note": "515 runs in the 2026 season."
+    },
+    {
+      "id": "priyansh-arya",
+      "name": "Priyansh Arya",
+      "role": "BAT",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 50,
+      "stats": {
+        "matches": 31,
+        "form": 79,
+        "batAvg": 29.5,
+        "strikeRate": 184
+      },
+      "prevPrice": 380,
+      "prevTeam": "PBKS"
+    },
+    {
+      "id": "prasidh-krishna",
+      "name": "Prasidh Krishna",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 81,
+        "form": 79,
+        "bowlAvg": 28.6,
+        "economy": 8.9
+      },
+      "prevPrice": 950,
+      "prevTeam": "GT",
+      "note": "Top wicket-taker in 2025."
+    },
+    {
+      "id": "mohammed-siraj",
+      "name": "Mohammed Siraj",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 125,
+        "form": 78,
+        "bowlAvg": 30.4,
+        "economy": 8.8
+      },
+      "marquee": true,
+      "prevPrice": 1225,
+      "prevTeam": "GT",
+      "photo": "photos/mohammed-siraj.webp",
+      "photoCredit": "Prime Minister's Office, GODL-India, via Wikimedia Commons"
+    },
+    {
+      "id": "josh-inglis",
+      "name": "Josh Inglis",
+      "role": "WK",
+      "country": "Australia",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 17,
+        "form": 78,
+        "batAvg": 30.5,
+        "strikeRate": 160
+      },
+      "prevPrice": 860,
+      "prevTeam": "LSG",
+      "photo": "photos/josh-inglis.webp",
+      "photoCredit": "EGilham, CC BY-SA 4.0, via Wikimedia Commons"
+    },
+    {
+      "id": "rishabh-pant",
+      "name": "Rishabh Pant",
+      "role": "WK",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 139,
+        "form": 78,
+        "batAvg": 33,
+        "strikeRate": 146
+      },
+      "marquee": true,
+      "prevPrice": 1500,
+      "prevTeam": "DC",
+      "note": "Back in Delhi after two seasons with Lucknow Super Giants.",
+      "photo": "photos/rishabh-pant.webp",
+      "photoCredit": "Prime Minister's Office, GODL-India, via Wikimedia Commons"
+    },
+    {
+      "id": "tristan-stubbs",
+      "name": "Tristan Stubbs",
+      "role": "BAT",
+      "country": "South Africa",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 46,
+        "form": 78,
+        "batAvg": 37,
+        "strikeRate": 154
+      },
+      "prevPrice": 1000,
+      "prevTeam": "DC"
+    },
+    {
+      "id": "sonny-baker",
+      "name": "Sonny Baker",
+      "role": "FAST",
+      "country": "England",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 0,
+        "form": 78,
+        "bowlAvg": 22.5,
+        "economy": 8.6
+      },
+      "marquee": true,
+      "note": "Right-arm quick with a high top speed.",
+      "photo": "photos/sonny-baker.webp",
+      "photoCredit": "Dave Morton, Public domain, via Wikimedia Commons"
+    },
+    {
+      "id": "quinton-de-kock",
+      "name": "Quinton de Kock",
+      "role": "WK",
+      "country": "South Africa",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 100,
+      "stats": {
+        "matches": 124,
+        "form": 77,
+        "batAvg": 30.9,
+        "strikeRate": 136
+      },
+      "prevPrice": 100,
+      "prevTeam": "MI",
+      "photo": "photos/quinton-de-kock.webp",
+      "photoCredit": "NAPARAZZI, CC BY-SA 2.0, via Wikimedia Commons"
+    },
+    {
+      "id": "devdutt-padikkal",
+      "name": "Devdutt Padikkal",
+      "role": "BAT",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 89,
+        "form": 77,
+        "batAvg": 27.5,
+        "strikeRate": 135
+      },
+      "prevPrice": 200,
+      "prevTeam": "RCB"
+    },
+    {
+      "id": "jacob-bethell",
+      "name": "Jacob Bethell",
+      "role": "AR",
+      "country": "England",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 11,
+        "form": 77,
+        "batAvg": 27.5,
+        "strikeRate": 151,
+        "bowlAvg": 32,
+        "economy": 8.4
+      },
+      "prevPrice": 260,
+      "released": true,
+      "prevTeam": "RCB"
+    },
+    {
+      "id": "nathan-ellis",
+      "name": "Nathan Ellis",
+      "role": "FAST",
+      "country": "Australia",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 18,
+        "form": 77,
+        "bowlAvg": 29,
+        "economy": 8.6
+      },
+      "prevPrice": 200,
+      "prevTeam": "SRH"
+    },
+    {
+      "id": "riyan-parag",
+      "name": "Riyan Parag",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 98,
+        "form": 77,
+        "batAvg": 26,
+        "strikeRate": 141,
+        "bowlAvg": 45,
+        "economy": 9.7
+      },
+      "prevPrice": 1400,
+      "prevTeam": "RR"
+    },
+    {
+      "id": "jason-holder",
+      "name": "Jason Holder",
+      "role": "AR",
+      "country": "West Indies",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 58,
+        "form": 77,
+        "batAvg": 14.5,
+        "strikeRate": 126,
+        "bowlAvg": 25,
+        "economy": 8.6
+      },
+      "prevPrice": 700,
+      "prevTeam": "GT",
+      "photo": "photos/jason-holder.webp",
+      "photoCredit": "CRICKETNEXT, CC BY 3.0, via Wikimedia Commons"
+    },
+    {
+      "id": "nahid-rana",
+      "name": "Nahid Rana",
+      "role": "FAST",
+      "country": "Bangladesh",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 0,
+        "form": 77,
+        "bowlAvg": 23,
+        "economy": 8.1
+      },
+      "note": "Regularly above 145 km/h.",
+      "photo": "photos/nahid-rana.webp",
+      "photoCredit": "Press Information Department, Public domain, via Wikimedia Commons"
+    },
+    {
+      "id": "will-jacks",
+      "name": "Will Jacks",
+      "role": "AR",
+      "country": "England",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 34,
+        "form": 76,
+        "batAvg": 27.5,
+        "strikeRate": 151,
+        "bowlAvg": 29,
+        "economy": 8.4
+      },
+      "prevPrice": 525,
+      "prevTeam": "MI",
+      "photo": "photos/will-jacks.webp",
+      "photoCredit": "Dave Morton, Public domain, via Wikimedia Commons"
+    },
+    {
+      "id": "mitchell-santner",
+      "name": "Mitchell Santner",
+      "role": "SPIN",
+      "country": "New Zealand",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 42,
+        "form": 76,
+        "bowlAvg": 30,
+        "economy": 7.4
+      },
+      "prevPrice": 200,
+      "prevTeam": "MI"
+    },
+    {
+      "id": "krunal-pandya",
+      "name": "Krunal Pandya",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 157,
+        "form": 76,
+        "batAvg": 21.8,
+        "strikeRate": 132,
+        "bowlAvg": 33,
+        "economy": 7.6
+      },
+      "prevPrice": 575,
+      "prevTeam": "RCB",
+      "photo": "photos/krunal-pandya.webp",
+      "photoCredit": "Bollywood Hungama, CC BY 3.0, via Wikimedia Commons"
+    },
+    {
+      "id": "romario-shepherd",
+      "name": "Romario Shepherd",
+      "role": "AR",
+      "country": "West Indies",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 150,
+      "stats": {
+        "matches": 32,
+        "form": 76,
+        "batAvg": 21.5,
+        "strikeRate": 176,
+        "bowlAvg": 34,
+        "economy": 10.3
+      },
+      "prevPrice": 150,
+      "prevTeam": "RCB"
+    },
+    {
+      "id": "eshan-malinga",
+      "name": "Eshan Malinga",
+      "role": "FAST",
+      "country": "Sri Lanka",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 100,
+      "stats": {
+        "matches": 20,
+        "form": 76,
+        "bowlAvg": 23.5,
+        "economy": 9.1
+      },
+      "prevPrice": 120,
+      "prevTeam": "SRH"
+    },
+    {
+      "id": "yuzvendra-chahal",
+      "name": "Yuzvendra Chahal",
+      "role": "SPIN",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 187,
+        "form": 76,
+        "bowlAvg": 23,
+        "economy": 8
+      },
+      "marquee": true,
+      "prevPrice": 1800,
+      "prevTeam": "PBKS",
+      "note": "The leading wicket-taker in league history.",
+      "photo": "photos/yuzvendra-chahal.webp",
+      "photoCredit": "Prime Minister's Office, GODL-India, via Wikimedia Commons"
+    },
+    {
+      "id": "tim-seifert",
+      "name": "Tim Seifert",
+      "role": "WK",
+      "country": "New Zealand",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 150,
+      "stats": {
+        "matches": 10,
+        "form": 75,
+        "batAvg": 27,
+        "strikeRate": 146
+      },
+      "prevPrice": 150,
+      "prevTeam": "KKR"
+    },
+    {
+      "id": "ravi-bishnoi",
+      "name": "Ravi Bishnoi",
+      "role": "SPIN",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 91,
+        "form": 75,
+        "bowlAvg": 29.5,
+        "economy": 8.2
+      },
+      "prevPrice": 720,
+      "prevTeam": "RR"
+    },
+    {
+      "id": "sam-curran",
+      "name": "Sam Curran",
+      "role": "AR",
+      "country": "England",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 65,
+        "form": 75,
+        "batAvg": 24.5,
+        "strikeRate": 137,
+        "bowlAvg": 33.5,
+        "economy": 9.6
+      },
+      "prevPrice": 240,
+      "prevTeam": "LSG",
+      "note": "Joined from Rajasthan Royals in the trade for Mohammed Shami.",
+      "photo": "photos/sam-curran.webp",
+      "photoCredit": "Number 10, CC BY 2.0, via Wikimedia Commons"
+    },
+    {
+      "id": "jamie-overton",
+      "name": "Jamie Overton",
+      "role": "AR",
+      "country": "England",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 150,
+      "stats": {
+        "matches": 14,
+        "form": 74,
+        "batAvg": 19.5,
+        "strikeRate": 152,
+        "bowlAvg": 26.5,
+        "economy": 9.3
+      },
+      "prevPrice": 150,
+      "prevTeam": "CSK",
+      "photo": "photos/jamie-overton.webp",
+      "photoCredit": "Harrias, CC BY-SA 3.0, via Wikimedia Commons"
+    },
+    {
+      "id": "sherfane-rutherford",
+      "name": "Sherfane Rutherford",
+      "role": "BAT",
+      "country": "West Indies",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 150,
+      "stats": {
+        "matches": 37,
+        "form": 74,
+        "batAvg": 27.5,
+        "strikeRate": 152
+      },
+      "prevPrice": 260,
+      "prevTeam": "MI"
+    },
+    {
+      "id": "trent-boult",
+      "name": "Trent Boult",
+      "role": "FAST",
+      "country": "New Zealand",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 127,
+        "form": 74,
+        "bowlAvg": 27.2,
+        "economy": 8.5
+      },
+      "marquee": true,
+      "prevPrice": 1250,
+      "released": true,
+      "prevTeam": "MI",
+      "note": "New-ball left-armer with more than 140 league wickets.",
+      "photo": "photos/trent-boult.webp",
+      "photoCredit": "www.davidmolloyphotography.com from Sydney, Australia, CC BY 2.0, via Wikimedia Commons"
+    },
+    {
+      "id": "jitesh-sharma",
+      "name": "Jitesh Sharma",
+      "role": "WK",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 150,
+      "stats": {
+        "matches": 68,
+        "form": 74,
+        "batAvg": 24.8,
+        "strikeRate": 157
+      },
+      "prevPrice": 1100,
+      "prevTeam": "RCB"
+    },
+    {
+      "id": "harshit-rana",
+      "name": "Harshit Rana",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 150,
+      "stats": {
+        "matches": 34,
+        "form": 74,
+        "bowlAvg": 26,
+        "economy": 9.5
+      },
+      "prevPrice": 400,
+      "prevTeam": "KKR"
+    },
+    {
+      "id": "marcus-stoinis",
+      "name": "Marcus Stoinis",
+      "role": "AR",
+      "country": "Australia",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 120,
+        "form": 74,
+        "batAvg": 28.6,
+        "strikeRate": 145,
+        "bowlAvg": 35.5,
+        "economy": 9.6
+      },
+      "prevPrice": 1100,
+      "prevTeam": "PBKS",
+      "photo": "photos/marcus-stoinis.webp",
+      "photoCredit": "www.davidmolloyphotography.com from Sydney, Australia, CC BY 2.0, via Wikimedia Commons"
+    },
+    {
+      "id": "azmatullah-omarzai",
+      "name": "Azmatullah Omarzai",
+      "role": "AR",
+      "country": "Afghanistan",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 150,
+      "stats": {
+        "matches": 20,
+        "form": 74,
+        "batAvg": 19.5,
+        "strikeRate": 142,
+        "bowlAvg": 32,
+        "economy": 9
+      },
+      "prevPrice": 240,
+      "prevTeam": "PBKS"
+    },
+    {
+      "id": "glenn-phillips",
+      "name": "Glenn Phillips",
+      "role": "AR",
+      "country": "New Zealand",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 17,
+        "form": 74,
+        "batAvg": 24,
+        "strikeRate": 146,
+        "bowlAvg": 29,
+        "economy": 8.2
+      },
+      "prevPrice": 200,
+      "prevTeam": "GT"
+    },
+    {
+      "id": "ayush-mhatre",
+      "name": "Ayush Mhatre",
+      "role": "BAT",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 14,
+        "form": 73,
+        "batAvg": 32,
+        "strikeRate": 172
+      },
+      "prevPrice": 30,
+      "prevTeam": "CSK",
+      "note": "Captained India at the 2026 Under-19 World Cup."
+    },
+    {
+      "id": "jacob-duffy",
+      "name": "Jacob Duffy",
+      "role": "FAST",
+      "country": "New Zealand",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 9,
+        "form": 73,
+        "bowlAvg": 23.5,
+        "economy": 8.3
+      },
+      "prevPrice": 200,
+      "prevTeam": "RCB",
+      "photo": "photos/jacob-duffy.webp",
+      "photoCredit": "Dave Morton, Public domain, via Wikimedia Commons"
+    },
+    {
+      "id": "angkrish-raghuvanshi",
+      "name": "Angkrish Raghuvanshi",
+      "role": "BAT",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 50,
+      "stats": {
+        "matches": 36,
+        "form": 73,
+        "batAvg": 31,
+        "strikeRate": 145
+      },
+      "prevPrice": 300,
+      "prevTeam": "KKR"
+    },
+    {
+      "id": "rachin-ravindra",
+      "name": "Rachin Ravindra",
+      "role": "AR",
+      "country": "New Zealand",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 26,
+        "form": 73,
+        "batAvg": 25.6,
+        "strikeRate": 143,
+        "bowlAvg": 38,
+        "economy": 8.7
+      },
+      "marquee": true,
+      "prevPrice": 200,
+      "released": true,
+      "prevTeam": "KKR"
+    },
+    {
+      "id": "nitish-kumar-reddy",
+      "name": "Nitish Kumar Reddy",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 150,
+      "stats": {
+        "matches": 43,
+        "form": 73,
+        "batAvg": 28,
+        "strikeRate": 136,
+        "bowlAvg": 42,
+        "economy": 10.2
+      },
+      "prevPrice": 600,
+      "prevTeam": "SRH",
+      "photo": "photos/nitish-kumar-reddy.webp",
+      "photoCredit": "WikiWanderer261, CC0, via Wikimedia Commons"
+    },
+    {
+      "id": "nandre-burger",
+      "name": "Nandre Burger",
+      "role": "FAST",
+      "country": "South Africa",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 150,
+      "stats": {
+        "matches": 19,
+        "form": 73,
+        "bowlAvg": 27,
+        "economy": 8.8
+      },
+      "prevPrice": 350,
+      "prevTeam": "RR"
+    },
+    {
+      "id": "donovan-ferreira",
+      "name": "Donovan Ferreira",
+      "role": "AR",
+      "country": "South Africa",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 100,
+      "stats": {
+        "matches": 17,
+        "form": 73,
+        "batAvg": 28.5,
+        "strikeRate": 166,
+        "bowlAvg": 32,
+        "economy": 8.4
+      },
+      "prevPrice": 100,
+      "prevTeam": "RR"
+    },
+    {
+      "id": "washington-sundar",
+      "name": "Washington Sundar",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 78,
+        "form": 73,
+        "batAvg": 19.5,
+        "strikeRate": 134,
+        "bowlAvg": 36,
+        "economy": 7.7
+      },
+      "prevPrice": 320,
+      "prevTeam": "GT",
+      "photo": "photos/washington-sundar.webp",
+      "photoCredit": "Dee03, CC BY-SA 4.0, via Wikimedia Commons"
+    },
+    {
+      "id": "ravisrinivasan-sai-kishore",
+      "name": "Ravisrinivasan Sai Kishore",
+      "role": "SPIN",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 100,
+      "stats": {
+        "matches": 34,
+        "form": 73,
+        "bowlAvg": 23.5,
+        "economy": 8.8
+      },
+      "prevPrice": 200,
+      "prevTeam": "GT",
+      "photo": "photos/ravisrinivasan-sai-kishore.webp",
+      "photoCredit": "Dave Morton, Public domain, via Wikimedia Commons"
+    },
+    {
+      "id": "lungi-ngidi",
+      "name": "Lungi Ngidi",
+      "role": "FAST",
+      "country": "South Africa",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 25,
+        "form": 73,
+        "bowlAvg": 20.5,
+        "economy": 8.5
+      },
+      "prevPrice": 200,
+      "prevTeam": "DC",
+      "photo": "photos/lungi-ngidi.webp",
+      "photoCredit": "Storm machine, CC BY-SA 4.0, via Wikimedia Commons"
+    },
+    {
+      "id": "ben-duckett",
+      "name": "Ben Duckett",
+      "role": "BAT",
+      "country": "England",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 5,
+        "form": 73,
+        "batAvg": 28.5,
+        "strikeRate": 146
+      },
+      "prevPrice": 200,
+      "released": true,
+      "prevTeam": "DC"
+    },
+    {
+      "id": "shai-hope",
+      "name": "Shai Hope",
+      "role": "WK",
+      "country": "West Indies",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 9,
+        "form": 73,
+        "batAvg": 27,
+        "strikeRate": 141
+      },
+      "photo": "photos/shai-hope.webp",
+      "photoCredit": "CRICKETNEXT, CC BY 3.0, via Wikimedia Commons"
+    },
+    {
+      "id": "t-natarajan",
+      "name": "T Natarajan",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 150,
+      "stats": {
+        "matches": 72,
+        "form": 72,
+        "bowlAvg": 30,
+        "economy": 9
+      },
+      "prevPrice": 500,
+      "prevTeam": "SRH",
+      "note": "Traded back from Delhi Capitals.",
+      "photo": "photos/t-natarajan.webp",
+      "photoCredit": "Dee03, CC BY-SA 4.0, via Wikimedia Commons"
+    },
+    {
+      "id": "lhuan-dre-pretorius",
+      "name": "Lhuan-dre Pretorius",
+      "role": "WK",
+      "country": "South Africa",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 100,
+      "stats": {
+        "matches": 7,
+        "form": 72,
+        "batAvg": 26,
+        "strikeRate": 157
+      },
+      "prevPrice": 30,
+      "prevTeam": "RR"
+    },
+    {
+      "id": "shimron-hetmyer",
+      "name": "Shimron Hetmyer",
+      "role": "BAT",
+      "country": "West Indies",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 96,
+        "form": 72,
+        "batAvg": 28.6,
+        "strikeRate": 151
+      },
+      "marquee": true,
+      "prevPrice": 1100,
+      "released": true,
+      "prevTeam": "RR",
+      "note": "Left-handed finisher.",
+      "photo": "photos/shimron-hetmyer.webp",
+      "photoCredit": "CRICKETNEXT, CC BY 3.0, via Wikimedia Commons"
+    },
+    {
+      "id": "pathum-nissanka",
+      "name": "Pathum Nissanka",
+      "role": "BAT",
+      "country": "Sri Lanka",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 75,
+      "stats": {
+        "matches": 11,
+        "form": 72,
+        "batAvg": 29.5,
+        "strikeRate": 139
+      },
+      "prevPrice": 400,
+      "released": true,
+      "prevTeam": "DC"
+    },
+    {
+      "id": "devon-conway",
+      "name": "Devon Conway",
+      "role": "BAT",
+      "country": "New Zealand",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 29,
+        "form": 72,
+        "batAvg": 43,
+        "strikeRate": 139
+      }
+    },
+    {
+      "id": "daryl-mitchell",
+      "name": "Daryl Mitchell",
+      "role": "AR",
+      "country": "New Zealand",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 15,
+        "form": 72,
+        "batAvg": 28,
+        "strikeRate": 139,
+        "bowlAvg": 38,
+        "economy": 9.4
+      }
+    },
+    {
+      "id": "rahmanullah-gurbaz",
+      "name": "Rahmanullah Gurbaz",
+      "role": "WK",
+      "country": "Afghanistan",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 18,
+        "form": 72,
+        "batAvg": 22.5,
+        "strikeRate": 133
+      }
+    },
+    {
+      "id": "siddharth-joon",
+      "name": "Siddharth Joon",
+      "role": "WK",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 0,
+        "form": 72,
+        "batAvg": 41,
+        "strikeRate": 167
+      },
+      "note": "Twenty-year-old wicketkeeper-batter."
+    },
+    {
+      "id": "akeal-hosein",
+      "name": "Akeal Hosein",
+      "role": "SPIN",
+      "country": "West Indies",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 150,
+      "stats": {
+        "matches": 14,
+        "form": 71,
+        "bowlAvg": 27.5,
+        "economy": 7.5
+      },
+      "prevPrice": 200,
+      "prevTeam": "CSK"
+    },
+    {
+      "id": "venkatesh-iyer",
+      "name": "Venkatesh Iyer",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 70,
+        "form": 71,
+        "batAvg": 29.6,
+        "strikeRate": 138,
+        "bowlAvg": 40,
+        "economy": 9.8
+      },
+      "prevPrice": 700,
+      "prevTeam": "RCB",
+      "photo": "photos/venkatesh-iyer.webp",
+      "photoCredit": "Kolkata Knight Riders, CC BY 3.0, via Wikimedia Commons"
+    },
+    {
+      "id": "mohammed-shami",
+      "name": "Mohammed Shami",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 132,
+        "form": 71,
+        "bowlAvg": 28,
+        "economy": 8.6
+      },
+      "prevPrice": 800,
+      "prevTeam": "RR",
+      "photo": "photos/mohammed-shami.webp",
+      "photoCredit": "President's Secretariat, GODL-India, via Wikimedia Commons"
+    },
+    {
+      "id": "xavier-bartlett",
+      "name": "Xavier Bartlett",
+      "role": "FAST",
+      "country": "Australia",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 100,
+      "stats": {
+        "matches": 14,
+        "form": 71,
+        "bowlAvg": 25,
+        "economy": 8.9
+      },
+      "prevPrice": 80,
+      "prevTeam": "PBKS"
+    },
+    {
+      "id": "prince-yadav",
+      "name": "Prince Yadav",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 50,
+      "stats": {
+        "matches": 20,
+        "form": 71,
+        "bowlAvg": 27,
+        "economy": 8.9
+      },
+      "prevPrice": 30,
+      "prevTeam": "LSG",
+      "note": "16 wickets in the 2026 season, then an India debut."
+    },
+    {
+      "id": "wanindu-hasaranga",
+      "name": "Wanindu Hasaranga",
+      "role": "AR",
+      "country": "Sri Lanka",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 37,
+        "form": 71,
+        "batAvg": 10,
+        "strikeRate": 129,
+        "bowlAvg": 23,
+        "economy": 8.4
+      },
+      "prevPrice": 200,
+      "released": true,
+      "prevTeam": "LSG"
+    },
+    {
+      "id": "david-miller",
+      "name": "David Miller",
+      "role": "BAT",
+      "country": "South Africa",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 150,
+        "form": 71,
+        "batAvg": 35.6,
+        "strikeRate": 139
+      },
+      "prevPrice": 200,
+      "prevTeam": "DC",
+      "photo": "photos/david-miller.webp",
+      "photoCredit": "Michael Sherman, CC BY 4.0, via Wikimedia Commons"
+    },
+    {
+      "id": "brydon-carse",
+      "name": "Brydon Carse",
+      "role": "AR",
+      "country": "England",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 100,
+      "stats": {
+        "matches": 5,
+        "form": 70,
+        "batAvg": 17,
+        "strikeRate": 139,
+        "bowlAvg": 27,
+        "economy": 8.8
+      },
+      "prevPrice": 100,
+      "prevTeam": "SRH",
+      "photo": "photos/brydon-carse.webp",
+      "photoCredit": "Dave Morton, Public domain, via Wikimedia Commons"
+    },
+    {
+      "id": "lockie-ferguson",
+      "name": "Lockie Ferguson",
+      "role": "FAST",
+      "country": "New Zealand",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 50,
+        "form": 70,
+        "bowlAvg": 29.5,
+        "economy": 9
+      },
+      "prevPrice": 200,
+      "released": true,
+      "prevTeam": "PBKS",
+      "photo": "photos/lockie-ferguson.webp",
+      "photoCredit": "CRICKETNEXT, CC BY 3.0, via Wikimedia Commons"
+    },
+    {
+      "id": "harshal-patel",
+      "name": "Harshal Patel",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 150,
+      "stats": {
+        "matches": 128,
+        "form": 70,
+        "bowlAvg": 23.8,
+        "economy": 8.9
+      },
+      "prevPrice": 400,
+      "prevTeam": "GT",
+      "note": "Traded from Sunrisers Hyderabad. Top wicket-taker in 2021 and 2024."
+    },
+    {
+      "id": "mohsin-khan",
+      "name": "Mohsin Khan",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 50,
+      "stats": {
+        "matches": 32,
+        "form": 70,
+        "bowlAvg": 25,
+        "economy": 8.4
+      },
+      "prevPrice": 400,
+      "prevTeam": "LSG"
+    },
+    {
+      "id": "anrich-nortje",
+      "name": "Anrich Nortje",
+      "role": "FAST",
+      "country": "South Africa",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 50,
+        "form": 70,
+        "bowlAvg": 28.4,
+        "economy": 9.1
+      },
+      "prevPrice": 200,
+      "released": true,
+      "prevTeam": "LSG"
+    },
+    {
+      "id": "kusal-mendis",
+      "name": "Kusal Mendis",
+      "role": "WK",
+      "country": "Sri Lanka",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 100,
+      "stats": {
+        "matches": 1,
+        "form": 70,
+        "batAvg": 27,
+        "strikeRate": 137
+      }
+    },
+    {
+      "id": "bailapudi-yeswanth",
+      "name": "Bailapudi Yeswanth",
+      "role": "SPIN",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 0,
+        "form": 70,
+        "bowlAvg": 17.5,
+        "economy": 6.4
+      },
+      "note": "Andhra leg-spinner; among the most economical bowlers of the 2026 Syed Mushtaq Ali Trophy."
+    },
+    {
+      "id": "khaleel-ahmed",
+      "name": "Khaleel Ahmed",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 150,
+      "stats": {
+        "matches": 78,
+        "form": 69,
+        "bowlAvg": 26.8,
+        "economy": 9
+      },
+      "prevPrice": 480,
+      "prevTeam": "SRH",
+      "photo": "photos/khaleel-ahmed.webp",
+      "photoCredit": "Dave Morton, Public domain, via Wikimedia Commons"
+    },
+    {
+      "id": "shashank-singh",
+      "name": "Shashank Singh",
+      "role": "BAT",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 50,
+      "stats": {
+        "matches": 52,
+        "form": 69,
+        "batAvg": 34.5,
+        "strikeRate": 155
+      },
+      "prevPrice": 550,
+      "prevTeam": "PBKS"
+    },
+    {
+      "id": "ben-dwarshuis",
+      "name": "Ben Dwarshuis",
+      "role": "FAST",
+      "country": "Australia",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 100,
+      "stats": {
+        "matches": 6,
+        "form": 69,
+        "bowlAvg": 25,
+        "economy": 8.7
+      },
+      "prevPrice": 440,
+      "prevTeam": "PBKS"
+    },
+    {
+      "id": "matt-henry",
+      "name": "Matt Henry",
+      "role": "FAST",
+      "country": "New Zealand",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 12,
+        "form": 68,
+        "bowlAvg": 31,
+        "economy": 9.2
+      },
+      "prevPrice": 200,
+      "released": true,
+      "prevTeam": "CSK",
+      "photo": "photos/matt-henry.webp",
+      "photoCredit": "JaumeBG, CC BY-SA 4.0, via Wikimedia Commons"
+    },
+    {
+      "id": "naman-dhir",
+      "name": "Naman Dhir",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 50,
+      "stats": {
+        "matches": 36,
+        "form": 68,
+        "batAvg": 26,
+        "strikeRate": 164,
+        "bowlAvg": 36,
+        "economy": 9.4
+      },
+      "prevPrice": 525,
+      "prevTeam": "MI"
+    },
+    {
+      "id": "rovman-powell",
+      "name": "Rovman Powell",
+      "role": "BAT",
+      "country": "West Indies",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 150,
+      "stats": {
+        "matches": 36,
+        "form": 68,
+        "batAvg": 21,
+        "strikeRate": 149
+      },
+      "prevPrice": 150,
+      "prevTeam": "KKR"
+    },
+    {
+      "id": "gerald-coetzee",
+      "name": "Gerald Coetzee",
+      "role": "FAST",
+      "country": "South Africa",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 16,
+        "form": 68,
+        "bowlAvg": 29.5,
+        "economy": 9.9
+      },
+      "prevPrice": 200,
+      "released": true,
+      "prevTeam": "SRH",
+      "photo": "photos/gerald-coetzee.webp",
+      "photoCredit": "EGilham, CC BY-SA 4.0, via Wikimedia Commons"
+    },
+    {
+      "id": "sandeep-sharma",
+      "name": "Sandeep Sharma",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 100,
+      "stats": {
+        "matches": 148,
+        "form": 68,
+        "bowlAvg": 28,
+        "economy": 8.1
+      },
+      "prevPrice": 400,
+      "prevTeam": "RR"
+    },
+    {
+      "id": "tom-banton",
+      "name": "Tom Banton",
+      "role": "WK",
+      "country": "England",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 150,
+      "stats": {
+        "matches": 5,
+        "form": 68,
+        "batAvg": 25,
+        "strikeRate": 147
+      },
+      "prevPrice": 200,
+      "prevTeam": "GT"
+    },
+    {
+      "id": "mayank-yadav",
+      "name": "Mayank Yadav",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 100,
+      "stats": {
+        "matches": 14,
+        "form": 68,
+        "bowlAvg": 24.5,
+        "economy": 8.6
+      },
+      "prevPrice": 1100,
+      "prevTeam": "LSG"
+    },
+    {
+      "id": "dan-lawrence",
+      "name": "Dan Lawrence",
+      "role": "AR",
+      "country": "England",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 0,
+        "form": 68,
+        "batAvg": 26.5,
+        "strikeRate": 146,
+        "bowlAvg": 29,
+        "economy": 8
+      },
+      "photo": "photos/dan-lawrence.webp",
+      "photoCredit": "Dave Morton, Public domain, via Wikimedia Commons"
+    },
+    {
+      "id": "will-o-rourke",
+      "name": "Will O’Rourke",
+      "role": "FAST",
+      "country": "New Zealand",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 3,
+        "form": 68,
+        "bowlAvg": 26,
+        "economy": 8.7
+      },
+      "photo": "photos/will-o-rourke.webp",
+      "photoCredit": "Dave Morton, Public domain, via Wikimedia Commons"
+    },
+    {
+      "id": "allah-ghazanfar",
+      "name": "Allah Ghazanfar",
+      "role": "SPIN",
+      "country": "Afghanistan",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 150,
+      "stats": {
+        "matches": 9,
+        "form": 67,
+        "bowlAvg": 24,
+        "economy": 7.6
+      },
+      "prevPrice": 480,
+      "released": true,
+      "prevTeam": "MI"
+    },
+    {
+      "id": "rasikh-salam-dar",
+      "name": "Rasikh Salam Dar",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 28,
+        "form": 67,
+        "bowlAvg": 26,
+        "economy": 9.5
+      },
+      "prevPrice": 600,
+      "prevTeam": "RCB",
+      "photo": "photos/rasikh-salam-dar.webp",
+      "photoCredit": "Wani Moomin, CC BY-SA 4.0, via Wikimedia Commons"
+    },
+    {
+      "id": "vaibhav-arora",
+      "name": "Vaibhav Arora",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 50,
+      "stats": {
+        "matches": 46,
+        "form": 67,
+        "bowlAvg": 28.4,
+        "economy": 9.3
+      },
+      "prevPrice": 180,
+      "prevTeam": "KKR"
+    },
+    {
+      "id": "mitchell-owen",
+      "name": "Mitchell Owen",
+      "role": "AR",
+      "country": "Australia",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 5,
+        "form": 67,
+        "batAvg": 25,
+        "strikeRate": 174,
+        "bowlAvg": 33,
+        "economy": 9.6
+      },
+      "prevPrice": 300,
+      "released": true,
+      "prevTeam": "PBKS"
+    },
+    {
+      "id": "george-linde",
+      "name": "George Linde",
+      "role": "AR",
+      "country": "South Africa",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 100,
+      "stats": {
+        "matches": 4,
+        "form": 67,
+        "batAvg": 19,
+        "strikeRate": 139,
+        "bowlAvg": 25,
+        "economy": 7.5
+      },
+      "prevPrice": 100,
+      "released": true,
+      "prevTeam": "LSG"
+    },
+    {
+      "id": "ashutosh-sharma",
+      "name": "Ashutosh Sharma",
+      "role": "BAT",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 35,
+        "form": 67,
+        "batAvg": 26.5,
+        "strikeRate": 163
+      },
+      "prevPrice": 380,
+      "prevTeam": "DC"
+    },
+    {
+      "id": "mahli-beardman",
+      "name": "Mahli Beardman",
+      "role": "FAST",
+      "country": "Australia",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 0,
+        "form": 67,
+        "bowlAvg": 23,
+        "economy": 8.6
+      }
+    },
+    {
+      "id": "mujeeb-ur-rahman",
+      "name": "Mujeeb Ur Rahman",
+      "role": "SPIN",
+      "country": "Afghanistan",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 20,
+        "form": 67,
+        "bowlAvg": 30,
+        "economy": 8.1
+      }
+    },
+    {
+      "id": "maheesh-theekshana",
+      "name": "Maheesh Theekshana",
+      "role": "SPIN",
+      "country": "Sri Lanka",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 100,
+      "stats": {
+        "matches": 38,
+        "form": 67,
+        "bowlAvg": 31.5,
+        "economy": 8.1
+      },
+      "photo": "photos/maheesh-theekshana.webp",
+      "photoCredit": "04 ATM 04, CC BY-SA 4.0, via Wikimedia Commons"
+    },
+    {
+      "id": "kartik-sharma",
+      "name": "Kartik Sharma",
+      "role": "WK",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 12,
+        "form": 66,
+        "batAvg": 24.5,
+        "strikeRate": 154
+      },
+      "prevPrice": 1420,
+      "prevTeam": "CSK",
+      "note": "Joint-highest price for an uncapped player at the 2026 auction."
+    },
+    {
+      "id": "sarfaraz-khan",
+      "name": "Sarfaraz Khan",
+      "role": "BAT",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 75,
+      "stats": {
+        "matches": 58,
+        "form": 66,
+        "batAvg": 24.6,
+        "strikeRate": 138
+      },
+      "prevPrice": 75,
+      "prevTeam": "CSK"
+    },
+    {
+      "id": "matthew-short",
+      "name": "Matthew Short",
+      "role": "AR",
+      "country": "Australia",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 150,
+      "stats": {
+        "matches": 12,
+        "form": 66,
+        "batAvg": 24.5,
+        "strikeRate": 146,
+        "bowlAvg": 32,
+        "economy": 8.3
+      },
+      "prevPrice": 150,
+      "released": true,
+      "prevTeam": "CSK"
+    },
+    {
+      "id": "spencer-johnson",
+      "name": "Spencer Johnson",
+      "role": "FAST",
+      "country": "Australia",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 11,
+        "form": 66,
+        "bowlAvg": 33,
+        "economy": 9.3
+      },
+      "prevPrice": 150,
+      "released": true,
+      "prevTeam": "CSK"
+    },
+    {
+      "id": "corbin-bosch",
+      "name": "Corbin Bosch",
+      "role": "AR",
+      "country": "South Africa",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 75,
+      "stats": {
+        "matches": 12,
+        "form": 66,
+        "batAvg": 21,
+        "strikeRate": 144,
+        "bowlAvg": 26,
+        "economy": 8.7
+      },
+      "prevPrice": 75,
+      "prevTeam": "MI"
+    },
+    {
+      "id": "deepak-chahar",
+      "name": "Deepak Chahar",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 99,
+        "form": 66,
+        "bowlAvg": 29.4,
+        "economy": 8.2
+      },
+      "prevPrice": 925,
+      "released": true,
+      "prevTeam": "MI",
+      "photo": "photos/deepak-chahar.webp",
+      "photoCredit": "G. D. GOENKA SCHOOL, AGRA, CC BY 3.0, via Wikimedia Commons"
+    },
+    {
+      "id": "yash-dayal",
+      "name": "Yash Dayal",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 43,
+        "form": 66,
+        "bowlAvg": 33.5,
+        "economy": 9.6
+      },
+      "prevPrice": 500,
+      "prevTeam": "RCB"
+    },
+    {
+      "id": "suyash-sharma",
+      "name": "Suyash Sharma",
+      "role": "SPIN",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 41,
+        "form": 66,
+        "bowlAvg": 33,
+        "economy": 8.6
+      },
+      "prevPrice": 260,
+      "prevTeam": "RCB",
+      "photo": "photos/suyash-sharma.webp",
+      "photoCredit": "Kolkata Knight Riders, CC BY 3.0, via Wikimedia Commons"
+    },
+    {
+      "id": "nuwan-thushara",
+      "name": "Nuwan Thushara",
+      "role": "FAST",
+      "country": "Sri Lanka",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 100,
+      "stats": {
+        "matches": 12,
+        "form": 66,
+        "bowlAvg": 27,
+        "economy": 9
+      },
+      "prevPrice": 160,
+      "prevTeam": "RCB"
+    },
+    {
+      "id": "jordan-cox",
+      "name": "Jordan Cox",
+      "role": "WK",
+      "country": "England",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 75,
+      "stats": {
+        "matches": 3,
+        "form": 66,
+        "batAvg": 27,
+        "strikeRate": 146
+      },
+      "prevPrice": 75,
+      "prevTeam": "RCB"
+    },
+    {
+      "id": "kwena-maphaka",
+      "name": "Kwena Maphaka",
+      "role": "FAST",
+      "country": "South Africa",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 100,
+      "stats": {
+        "matches": 5,
+        "form": 66,
+        "bowlAvg": 28,
+        "economy": 9.4
+      },
+      "prevPrice": 150,
+      "released": true,
+      "prevTeam": "RR"
+    },
+    {
+      "id": "digvesh-rathi",
+      "name": "Digvesh Rathi",
+      "role": "SPIN",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 25,
+        "form": 66,
+        "bowlAvg": 30.5,
+        "economy": 8.4
+      },
+      "prevPrice": 30,
+      "prevTeam": "LSG"
+    },
+    {
+      "id": "avesh-khan",
+      "name": "Avesh Khan",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 88,
+        "form": 66,
+        "bowlAvg": 28.6,
+        "economy": 9.2
+      },
+      "prevPrice": 975,
+      "released": true,
+      "prevTeam": "LSG"
+    },
+    {
+      "id": "sameer-rizvi",
+      "name": "Sameer Rizvi",
+      "role": "BAT",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 25,
+        "form": 66,
+        "batAvg": 29,
+        "strikeRate": 148
+      },
+      "prevPrice": 95,
+      "prevTeam": "DC"
+    },
+    {
+      "id": "jake-fraser-mcgurk",
+      "name": "Jake Fraser-McGurk",
+      "role": "BAT",
+      "country": "Australia",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 15,
+        "form": 66,
+        "batAvg": 25.6,
+        "strikeRate": 199
+      },
+      "photo": "photos/jake-fraser-mcgurk.webp",
+      "photoCredit": "DustyNail, CC BY-SA 4.0, via Wikimedia Commons"
+    },
+    {
+      "id": "tom-curran",
+      "name": "Tom Curran",
+      "role": "AR",
+      "country": "England",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 13,
+        "form": 66,
+        "batAvg": 20,
+        "strikeRate": 137,
+        "bowlAvg": 29,
+        "economy": 9.2
+      },
+      "photo": "photos/tom-curran.webp",
+      "photoCredit": "Ytfc23, CC BY-SA 4.0, via Wikimedia Commons"
+    },
+    {
+      "id": "fazalhaq-farooqi",
+      "name": "Fazalhaq Farooqi",
+      "role": "FAST",
+      "country": "Afghanistan",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 12,
+        "form": 66,
+        "bowlAvg": 34,
+        "economy": 9
+      },
+      "photo": "photos/fazalhaq-farooqi.webp",
+      "photoCredit": "Afghanistan Cricket Board Official, CC BY 3.0, via Wikimedia Commons"
+    },
+    {
+      "id": "kamindu-mendis",
+      "name": "Kamindu Mendis",
+      "role": "AR",
+      "country": "Sri Lanka",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 75,
+      "stats": {
+        "matches": 7,
+        "form": 65,
+        "batAvg": 23.5,
+        "strikeRate": 134,
+        "bowlAvg": 30,
+        "economy": 8
+      },
+      "prevPrice": 75,
+      "released": true,
+      "prevTeam": "SRH",
+      "note": "Bowls spin with either arm."
+    },
+    {
+      "id": "dasun-shanaka",
+      "name": "Dasun Shanaka",
+      "role": "AR",
+      "country": "Sri Lanka",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 100,
+      "stats": {
+        "matches": 8,
+        "form": 65,
+        "batAvg": 20.5,
+        "strikeRate": 146,
+        "bowlAvg": 31,
+        "economy": 8.8
+      },
+      "prevPrice": 200,
+      "prevTeam": "RR"
+    },
+    {
+      "id": "ayush-badoni",
+      "name": "Ayush Badoni",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 75,
+      "stats": {
+        "matches": 69,
+        "form": 65,
+        "batAvg": 26,
+        "strikeRate": 139,
+        "bowlAvg": 33,
+        "economy": 8.4
+      },
+      "prevPrice": 400,
+      "prevTeam": "LSG"
+    },
+    {
+      "id": "matthew-breetzke",
+      "name": "Matthew Breetzke",
+      "role": "BAT",
+      "country": "South Africa",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 75,
+      "stats": {
+        "matches": 3,
+        "form": 65,
+        "batAvg": 28,
+        "strikeRate": 137
+      },
+      "prevPrice": 75,
+      "released": true,
+      "prevTeam": "LSG"
+    },
+    {
+      "id": "auqib-nabi",
+      "name": "Auqib Nabi",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 10,
+        "form": 65,
+        "bowlAvg": 25,
+        "economy": 8.8
+      },
+      "prevPrice": 840,
+      "prevTeam": "DC",
+      "note": "Leading wicket-taker in Jammu and Kashmir’s first Ranji Trophy title."
+    },
+    {
+      "id": "kyle-jamieson",
+      "name": "Kyle Jamieson",
+      "role": "FAST",
+      "country": "New Zealand",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 150,
+      "stats": {
+        "matches": 20,
+        "form": 65,
+        "bowlAvg": 29,
+        "economy": 9.6
+      },
+      "prevPrice": 200,
+      "prevTeam": "DC",
+      "photo": "photos/kyle-jamieson.webp",
+      "photoCredit": "Photographer - David Hollander, CC BY 3.0 nz, via Wikimedia Commons"
+    },
+    {
+      "id": "rahul-chahar",
+      "name": "Rahul Chahar",
+      "role": "SPIN",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 100,
+      "stats": {
+        "matches": 82,
+        "form": 64,
+        "bowlAvg": 28.6,
+        "economy": 7.8
+      },
+      "prevPrice": 520,
+      "prevTeam": "CSK"
+    },
+    {
+      "id": "jack-edwards",
+      "name": "Jack Edwards",
+      "role": "AR",
+      "country": "Australia",
+      "overseas": true,
+      "capped": false,
+      "basePrice": 100,
+      "stats": {
+        "matches": 9,
+        "form": 64,
+        "batAvg": 21.5,
+        "strikeRate": 146,
+        "bowlAvg": 27,
+        "economy": 9
+      },
+      "prevPrice": 300,
+      "prevTeam": "CSK",
+      "note": "Seam-bowling all-rounder, traded from Sunrisers Hyderabad.",
+      "photo": "photos/jack-edwards.webp",
+      "photoCredit": "DustyNail, CC BY-SA 4.0, via Wikimedia Commons"
+    },
+    {
+      "id": "richard-gleeson",
+      "name": "Richard Gleeson",
+      "role": "FAST",
+      "country": "England",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 150,
+      "stats": {
+        "matches": 6,
+        "form": 64,
+        "bowlAvg": 26,
+        "economy": 8.6
+      },
+      "prevPrice": 75,
+      "released": true,
+      "prevTeam": "RCB",
+      "photo": "photos/richard-gleeson.webp",
+      "photoCredit": "Charltonkyle, CC BY-SA 4.0, via Wikimedia Commons"
+    },
+    {
+      "id": "harsh-dubey",
+      "name": "Harsh Dubey",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 50,
+      "stats": {
+        "matches": 11,
+        "form": 64,
+        "batAvg": 19,
+        "strikeRate": 137,
+        "bowlAvg": 28,
+        "economy": 8.4
+      },
+      "prevPrice": 30,
+      "prevTeam": "SRH"
+    },
+    {
+      "id": "harpreet-brar",
+      "name": "Harpreet Brar",
+      "role": "SPIN",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 50,
+      "stats": {
+        "matches": 51,
+        "form": 64,
+        "bowlAvg": 31.5,
+        "economy": 7.9
+      },
+      "prevPrice": 150,
+      "prevTeam": "PBKS"
+    },
+    {
+      "id": "dushmantha-chameera",
+      "name": "Dushmantha Chameera",
+      "role": "FAST",
+      "country": "Sri Lanka",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 100,
+      "stats": {
+        "matches": 23,
+        "form": 64,
+        "bowlAvg": 34,
+        "economy": 9.4
+      },
+      "prevPrice": 75,
+      "released": true,
+      "prevTeam": "DC"
+    },
+    {
+      "id": "rehan-ahmed",
+      "name": "Rehan Ahmed",
+      "role": "AR",
+      "country": "England",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 75,
+      "stats": {
+        "matches": 2,
+        "form": 64,
+        "batAvg": 21,
+        "strikeRate": 137,
+        "bowlAvg": 24,
+        "economy": 7.9
+      },
+      "prevPrice": 75,
+      "released": true,
+      "prevTeam": "DC"
+    },
+    {
+      "id": "james-coles",
+      "name": "James Coles",
+      "role": "AR",
+      "country": "England",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 75,
+      "stats": {
+        "matches": 0,
+        "form": 64,
+        "batAvg": 27,
+        "strikeRate": 146,
+        "bowlAvg": 27,
+        "economy": 7.8
+      },
+      "photo": "photos/james-coles.webp",
+      "photoCredit": "Dave Morton, Public domain, via Wikimedia Commons"
+    },
+    {
+      "id": "taskin-ahmed",
+      "name": "Taskin Ahmed",
+      "role": "FAST",
+      "country": "Bangladesh",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 75,
+      "stats": {
+        "matches": 0,
+        "form": 64,
+        "bowlAvg": 24,
+        "economy": 8
+      },
+      "photo": "photos/taskin-ahmed.webp",
+      "photoCredit": "Press Information Department, Public domain, via Wikimedia Commons"
+    },
+    {
+      "id": "shardul-thakur",
+      "name": "Shardul Thakur",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 150,
+      "stats": {
+        "matches": 115,
+        "form": 63,
+        "batAvg": 12.4,
+        "strikeRate": 138,
+        "bowlAvg": 29.8,
+        "economy": 9.4
+      },
+      "prevPrice": 200,
+      "prevTeam": "MI"
+    },
+    {
+      "id": "blessing-muzarabani",
+      "name": "Blessing Muzarabani",
+      "role": "FAST",
+      "country": "Zimbabwe",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 75,
+      "stats": {
+        "matches": 4,
+        "form": 63,
+        "bowlAvg": 26,
+        "economy": 8.3
+      },
+      "prevPrice": 75,
+      "released": true,
+      "prevTeam": "KKR"
+    },
+    {
+      "id": "tushar-deshpande",
+      "name": "Tushar Deshpande",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 100,
+      "stats": {
+        "matches": 54,
+        "form": 63,
+        "bowlAvg": 31.5,
+        "economy": 9.4
+      },
+      "prevPrice": 650,
+      "released": true,
+      "prevTeam": "RR",
+      "photo": "photos/tushar-deshpande.webp",
+      "photoCredit": "Dee03, CC BY-SA 4.0, via Wikimedia Commons"
+    },
+    {
+      "id": "rahul-tewatia",
+      "name": "Rahul Tewatia",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 50,
+      "stats": {
+        "matches": 123,
+        "form": 63,
+        "batAvg": 24.5,
+        "strikeRate": 138,
+        "bowlAvg": 34.5,
+        "economy": 8
+      },
+      "prevPrice": 400,
+      "prevTeam": "GT"
+    },
+    {
+      "id": "mukesh-kumar",
+      "name": "Mukesh Kumar",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 100,
+      "stats": {
+        "matches": 41,
+        "form": 63,
+        "bowlAvg": 31,
+        "economy": 10.2
+      },
+      "prevPrice": 800,
+      "prevTeam": "DC"
+    },
+    {
+      "id": "vipraj-nigam",
+      "name": "Vipraj Nigam",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 26,
+        "form": 63,
+        "batAvg": 18.5,
+        "strikeRate": 172,
+        "bowlAvg": 31,
+        "economy": 9.1
+      },
+      "prevPrice": 50,
+      "prevTeam": "DC"
+    },
+    {
+      "id": "abishek-porel",
+      "name": "Abishek Porel",
+      "role": "WK",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 40,
+      "stats": {
+        "matches": 36,
+        "form": 63,
+        "batAvg": 26,
+        "strikeRate": 146
+      },
+      "prevPrice": 400,
+      "released": true,
+      "prevTeam": "DC"
+    },
+    {
+      "id": "paul-walter",
+      "name": "Paul Walter",
+      "role": "AR",
+      "country": "England",
+      "overseas": true,
+      "capped": false,
+      "basePrice": 50,
+      "stats": {
+        "matches": 0,
+        "form": 63,
+        "batAvg": 26,
+        "strikeRate": 144,
+        "bowlAvg": 27,
+        "economy": 8.6
+      }
+    },
+    {
+      "id": "uday-saharan",
+      "name": "Uday Saharan",
+      "role": "BAT",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 0,
+        "form": 63,
+        "batAvg": 38,
+        "strikeRate": 139
+      },
+      "note": "Captained India at the 2024 Under-19 World Cup."
+    },
+    {
+      "id": "urvil-patel",
+      "name": "Urvil Patel",
+      "role": "WK",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 10,
+        "form": 62,
+        "batAvg": 24,
+        "strikeRate": 184
+      },
+      "prevPrice": 30,
+      "prevTeam": "CSK"
+    },
+    {
+      "id": "kartik-tyagi",
+      "name": "Kartik Tyagi",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 32,
+        "form": 62,
+        "bowlAvg": 34,
+        "economy": 9.4
+      },
+      "prevPrice": 30,
+      "prevTeam": "KKR"
+    },
+    {
+      "id": "akash-deep",
+      "name": "Akash Deep",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 100,
+      "stats": {
+        "matches": 16,
+        "form": 62,
+        "bowlAvg": 36,
+        "economy": 10.1
+      },
+      "prevPrice": 100,
+      "released": true,
+      "prevTeam": "KKR"
+    },
+    {
+      "id": "aniket-verma",
+      "name": "Aniket Verma",
+      "role": "BAT",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 25,
+        "form": 62,
+        "batAvg": 26,
+        "strikeRate": 163
+      },
+      "prevPrice": 30,
+      "prevTeam": "SRH"
+    },
+    {
+      "id": "jaydev-unadkat",
+      "name": "Jaydev Unadkat",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 100,
+      "stats": {
+        "matches": 117,
+        "form": 62,
+        "bowlAvg": 30.4,
+        "economy": 8.9
+      },
+      "prevPrice": 100,
+      "released": true,
+      "prevTeam": "SRH",
+      "photo": "photos/jaydev-unadkat.webp",
+      "photoCredit": "Dave Morton, Public domain, via Wikimedia Commons"
+    },
+    {
+      "id": "adam-milne",
+      "name": "Adam Milne",
+      "role": "FAST",
+      "country": "New Zealand",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 150,
+      "stats": {
+        "matches": 13,
+        "form": 62,
+        "bowlAvg": 30,
+        "economy": 9
+      },
+      "prevPrice": 240,
+      "released": true,
+      "prevTeam": "RR"
+    },
+    {
+      "id": "yash-thakur",
+      "name": "Yash Thakur",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 50,
+      "stats": {
+        "matches": 26,
+        "form": 62,
+        "bowlAvg": 30,
+        "economy": 9.9
+      },
+      "prevPrice": 160,
+      "prevTeam": "PBKS"
+    },
+    {
+      "id": "ashok-sharma",
+      "name": "Ashok Sharma",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 30,
+      "stats": {
+        "matches": 12,
+        "form": 62,
+        "bowlAvg": 27,
+        "economy": 9.4
+      },
+      "prevPrice": 90,
+      "prevTeam": "GT"
+    },
+    {
+      "id": "manav-suthar",
+      "name": "Manav Suthar",
+      "role": "SPIN",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 50,
+      "stats": {
+        "matches": 9,
+        "form": 62,
+        "bowlAvg": 27,
+        "economy": 8.2
+      },
+      "prevPrice": 30,
+      "prevTeam": "GT",
+      "note": "Took 6/33 on Test debut in June 2026."
+    },
+    {
+      "id": "luke-wood",
+      "name": "Luke Wood",
+      "role": "FAST",
+      "country": "England",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 75,
+      "stats": {
+        "matches": 4,
+        "form": 62,
+        "bowlAvg": 27,
+        "economy": 8.6
+      },
+      "prevPrice": 75,
+      "released": true,
+      "prevTeam": "GT",
+      "photo": "photos/luke-wood.webp",
+      "photoCredit": "Dave Morton, Public domain, via Wikimedia Commons"
+    },
+    {
+      "id": "connor-esterhuizen",
+      "name": "Connor Esterhuizen",
+      "role": "WK",
+      "country": "South Africa",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 75,
+      "stats": {
+        "matches": 1,
+        "form": 62,
+        "batAvg": 29,
+        "strikeRate": 146
+      },
+      "prevPrice": 75,
+      "released": true,
+      "prevTeam": "GT"
+    },
+    {
+      "id": "nitish-rana",
+      "name": "Nitish Rana",
+      "role": "BAT",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 50,
+      "stats": {
+        "matches": 124,
+        "form": 62,
+        "batAvg": 27.4,
+        "strikeRate": 137
+      },
+      "prevPrice": 420,
+      "released": true,
+      "prevTeam": "DC"
+    },
+    {
+      "id": "nathan-smith",
+      "name": "Nathan Smith",
+      "role": "AR",
+      "country": "New Zealand",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 100,
+      "stats": {
+        "matches": 0,
+        "form": 62,
+        "batAvg": 20,
+        "strikeRate": 137,
+        "bowlAvg": 26,
+        "economy": 8.4
+      }
+    },
+    {
+      "id": "jayden-seales",
+      "name": "Jayden Seales",
+      "role": "FAST",
+      "country": "West Indies",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 150,
+      "stats": {
+        "matches": 0,
+        "form": 62,
+        "bowlAvg": 25,
+        "economy": 8.5
+      }
+    },
+    {
+      "id": "ramandeep-singh",
+      "name": "Ramandeep Singh",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 75,
+      "stats": {
+        "matches": 44,
+        "form": 61,
+        "batAvg": 18.5,
+        "strikeRate": 158,
+        "bowlAvg": 32,
+        "economy": 9.3
+      },
+      "prevPrice": 400,
+      "prevTeam": "KKR"
+    },
+    {
+      "id": "dilshan-madushanka",
+      "name": "Dilshan Madushanka",
+      "role": "FAST",
+      "country": "Sri Lanka",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 75,
+      "stats": {
+        "matches": 2,
+        "form": 61,
+        "bowlAvg": 26,
+        "economy": 8.7
+      },
+      "prevPrice": 75,
+      "released": true,
+      "prevTeam": "SRH"
+    },
+    {
+      "id": "nehal-wadhera",
+      "name": "Nehal Wadhera",
+      "role": "BAT",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 45,
+        "form": 61,
+        "batAvg": 26,
+        "strikeRate": 143
+      },
+      "prevPrice": 420,
+      "released": true,
+      "prevTeam": "PBKS"
+    },
+    {
+      "id": "suryansh-shedge",
+      "name": "Suryansh Shedge",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 50,
+      "stats": {
+        "matches": 16,
+        "form": 61,
+        "batAvg": 22,
+        "strikeRate": 158,
+        "bowlAvg": 35,
+        "economy": 9.7
+      },
+      "prevPrice": 100,
+      "prevTeam": "GT",
+      "note": "Joined in a swap with Punjab Kings in December 2026.",
+      "photo": "photos/suryansh-shedge.webp",
+      "photoCredit": "Unknown author Unknown author, CC BY 4.0, via Wikimedia Commons"
+    },
+    {
+      "id": "bevon-jacobs",
+      "name": "Bevon Jacobs",
+      "role": "BAT",
+      "country": "New Zealand",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 0,
+        "form": 61,
+        "batAvg": 29,
+        "strikeRate": 148
+      }
+    },
+    {
+      "id": "will-sutherland",
+      "name": "Will Sutherland",
+      "role": "AR",
+      "country": "Australia",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 75,
+      "stats": {
+        "matches": 0,
+        "form": 61,
+        "batAvg": 21,
+        "strikeRate": 142,
+        "bowlAvg": 25,
+        "economy": 8.5
+      },
+      "photo": "photos/will-sutherland.webp",
+      "photoCredit": "@evermorestation on Twitter, CC BY-SA 4.0, via Wikimedia Commons"
+    },
+    {
+      "id": "riley-meredith",
+      "name": "Riley Meredith",
+      "role": "FAST",
+      "country": "Australia",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 150,
+      "stats": {
+        "matches": 18,
+        "form": 61,
+        "bowlAvg": 31,
+        "economy": 9.1
+      }
+    },
+    {
+      "id": "shamar-joseph",
+      "name": "Shamar Joseph",
+      "role": "FAST",
+      "country": "West Indies",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 75,
+      "stats": {
+        "matches": 1,
+        "form": 61,
+        "bowlAvg": 25,
+        "economy": 8.7
+      }
+    },
+    {
+      "id": "keshav-maharaj",
+      "name": "Keshav Maharaj",
+      "role": "SPIN",
+      "country": "South Africa",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 75,
+      "stats": {
+        "matches": 3,
+        "form": 60,
+        "bowlAvg": 29,
+        "economy": 7.5
+      },
+      "prevPrice": 75,
+      "released": true,
+      "prevTeam": "MI"
+    },
+    {
+      "id": "salil-arora",
+      "name": "Salil Arora",
+      "role": "WK",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 8,
+        "form": 60,
+        "batAvg": 27,
+        "strikeRate": 163
+      },
+      "prevPrice": 150,
+      "prevTeam": "SRH"
+    },
+    {
+      "id": "david-payne",
+      "name": "David Payne",
+      "role": "FAST",
+      "country": "England",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 75,
+      "stats": {
+        "matches": 3,
+        "form": 60,
+        "bowlAvg": 23,
+        "economy": 8.4
+      },
+      "prevPrice": 150,
+      "released": true,
+      "prevTeam": "SRH"
+    },
+    {
+      "id": "vyshak-vijaykumar",
+      "name": "Vyshak Vijaykumar",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 23,
+        "form": 60,
+        "bowlAvg": 32,
+        "economy": 9.9
+      },
+      "prevPrice": 180,
+      "prevTeam": "PBKS"
+    },
+    {
+      "id": "gurnoor-brar",
+      "name": "Gurnoor Brar",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 50,
+      "stats": {
+        "matches": 5,
+        "form": 60,
+        "bowlAvg": 29,
+        "economy": 9.3
+      },
+      "prevPrice": 130,
+      "prevTeam": "PBKS",
+      "note": "Returned in a swap with Gujarat Titans in December 2026."
+    },
+    {
+      "id": "abdul-samad",
+      "name": "Abdul Samad",
+      "role": "BAT",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 74,
+        "form": 60,
+        "batAvg": 19.5,
+        "strikeRate": 150
+      },
+      "prevPrice": 420,
+      "prevTeam": "LSG",
+      "photo": "photos/abdul-samad.webp",
+      "photoCredit": "SunrisersIPL, CC BY 3.0, via Wikimedia Commons"
+    },
+    {
+      "id": "mukul-choudhary",
+      "name": "Mukul Choudhary",
+      "role": "WK",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 11,
+        "form": 60,
+        "batAvg": 25,
+        "strikeRate": 158
+      },
+      "prevPrice": 260,
+      "prevTeam": "LSG"
+    },
+    {
+      "id": "prithvi-shaw",
+      "name": "Prithvi Shaw",
+      "role": "BAT",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 75,
+      "stats": {
+        "matches": 82,
+        "form": 60,
+        "batAvg": 24,
+        "strikeRate": 147
+      },
+      "prevPrice": 75,
+      "prevTeam": "DC",
+      "photo": "photos/prithvi-shaw.webp",
+      "photoCredit": "CRICKETNEXT, CC BY 3.0, via Wikimedia Commons"
+    },
+    {
+      "id": "nikhil-chaudhary",
+      "name": "Nikhil Chaudhary",
+      "role": "AR",
+      "country": "Australia",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 100,
+      "stats": {
+        "matches": 0,
+        "form": 60,
+        "batAvg": 25,
+        "strikeRate": 148,
+        "bowlAvg": 28,
+        "economy": 8
+      }
+    },
+    {
+      "id": "reece-topley",
+      "name": "Reece Topley",
+      "role": "FAST",
+      "country": "England",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 75,
+      "stats": {
+        "matches": 6,
+        "form": 60,
+        "bowlAvg": 26,
+        "economy": 8.3
+      },
+      "photo": "photos/reece-topley.webp",
+      "photoCredit": "Kyle Andrews, CC BY-SA 4.0, via Wikimedia Commons"
+    },
+    {
+      "id": "mayank-agarwal",
+      "name": "Mayank Agarwal",
+      "role": "BAT",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 75,
+      "stats": {
+        "matches": 131,
+        "form": 60,
+        "batAvg": 22.8,
+        "strikeRate": 134
+      }
+    },
+    {
+      "id": "samant-jakhar",
+      "name": "Samant Jakhar",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 0,
+        "form": 60,
+        "batAvg": 24,
+        "strikeRate": 146,
+        "bowlAvg": 27,
+        "economy": 9.4
+      },
+      "note": "Haryana all-rounder."
+    },
+    {
+      "id": "zak-foulkes",
+      "name": "Zak Foulkes",
+      "role": "AR",
+      "country": "New Zealand",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 100,
+      "stats": {
+        "matches": 3,
+        "form": 59,
+        "batAvg": 18,
+        "strikeRate": 134,
+        "bowlAvg": 25,
+        "economy": 8.6
+      },
+      "prevPrice": 75,
+      "released": true,
+      "prevTeam": "CSK"
+    },
+    {
+      "id": "sakib-hussain",
+      "name": "Sakib Hussain",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 8,
+        "form": 59,
+        "bowlAvg": 24,
+        "economy": 9.2
+      },
+      "prevPrice": 30,
+      "prevTeam": "SRH"
+    },
+    {
+      "id": "duan-jansen",
+      "name": "Duan Jansen",
+      "role": "AR",
+      "country": "South Africa",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 100,
+      "stats": {
+        "matches": 1,
+        "form": 59,
+        "batAvg": 18,
+        "strikeRate": 138,
+        "bowlAvg": 27,
+        "economy": 8.6
+      }
+    },
+    {
+      "id": "daniel-sams",
+      "name": "Daniel Sams",
+      "role": "AR",
+      "country": "Australia",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 150,
+      "stats": {
+        "matches": 16,
+        "form": 59,
+        "batAvg": 14.5,
+        "strikeRate": 145,
+        "bowlAvg": 30,
+        "economy": 9
+      }
+    },
+    {
+      "id": "smaran-ravichandran",
+      "name": "Smaran Ravichandran",
+      "role": "BAT",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 4,
+        "form": 58,
+        "batAvg": 36,
+        "strikeRate": 152
+      },
+      "prevPrice": 30,
+      "prevTeam": "SRH"
+    },
+    {
+      "id": "praful-hinge",
+      "name": "Praful Hinge",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 8,
+        "form": 58,
+        "bowlAvg": 25,
+        "economy": 9.3
+      },
+      "prevPrice": 30,
+      "prevTeam": "SRH"
+    },
+    {
+      "id": "shahbaz-ahmed",
+      "name": "Shahbaz Ahmed",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 50,
+      "stats": {
+        "matches": 60,
+        "form": 58,
+        "batAvg": 18.5,
+        "strikeRate": 121,
+        "bowlAvg": 35.5,
+        "economy": 8.8
+      },
+      "prevPrice": 240,
+      "prevTeam": "LSG"
+    },
+    {
+      "id": "karun-nair",
+      "name": "Karun Nair",
+      "role": "BAT",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 75,
+      "stats": {
+        "matches": 87,
+        "form": 58,
+        "batAvg": 23.8,
+        "strikeRate": 131
+      },
+      "prevPrice": 50,
+      "released": true,
+      "prevTeam": "DC",
+      "photo": "photos/karun-nair.webp",
+      "photoCredit": "User:Vishu@2008, CC BY-SA 4.0, via Wikimedia Commons"
+    },
+    {
+      "id": "matthew-potts",
+      "name": "Matthew Potts",
+      "role": "FAST",
+      "country": "England",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 75,
+      "stats": {
+        "matches": 0,
+        "form": 58,
+        "bowlAvg": 26,
+        "economy": 8.7
+      },
+      "photo": "photos/matthew-potts.webp",
+      "photoCredit": "Dave Morton, Public domain, via Wikimedia Commons"
+    },
+    {
+      "id": "ashwani-kumar",
+      "name": "Ashwani Kumar",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 14,
+        "form": 57,
+        "bowlAvg": 25.8,
+        "economy": 9.5
+      },
+      "prevPrice": 30,
+      "prevTeam": "MI",
+      "note": "Took four wickets on league debut in 2025."
+    },
+    {
+      "id": "rahul-tripathi",
+      "name": "Rahul Tripathi",
+      "role": "BAT",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 75,
+      "stats": {
+        "matches": 101,
+        "form": 57,
+        "batAvg": 26.2,
+        "strikeRate": 138
+      },
+      "prevPrice": 75,
+      "released": true,
+      "prevTeam": "KKR"
+    },
+    {
+      "id": "tejasvi-dahiya",
+      "name": "Tejasvi Dahiya",
+      "role": "WK",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 4,
+        "form": 57,
+        "batAvg": 33,
+        "strikeRate": 156
+      },
+      "prevPrice": 300,
+      "released": true,
+      "prevTeam": "KKR",
+      "note": "342 runs in the 2026 Syed Mushtaq Ali Trophy."
+    },
+    {
+      "id": "akshat-raghuwanshi",
+      "name": "Akshat Raghuwanshi",
+      "role": "BAT",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 5,
+        "form": 57,
+        "batAvg": 29,
+        "strikeRate": 154
+      },
+      "prevPrice": 220,
+      "prevTeam": "LSG"
+    },
+    {
+      "id": "mohammad-nabi",
+      "name": "Mohammad Nabi",
+      "role": "AR",
+      "country": "Afghanistan",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 100,
+      "stats": {
+        "matches": 24,
+        "form": 57,
+        "batAvg": 15.5,
+        "strikeRate": 136,
+        "bowlAvg": 30,
+        "economy": 7.4
+      },
+      "photo": "photos/mohammad-nabi.webp",
+      "photoCredit": "K Popal, CC BY-SA 3.0, via Wikimedia Commons"
+    },
+    {
+      "id": "vikalp-tiwari",
+      "name": "Vikalp Tiwari",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 0,
+        "form": 57,
+        "batAvg": 25,
+        "strikeRate": 141,
+        "bowlAvg": 24,
+        "economy": 7.6
+      },
+      "note": "Seventeen-year-old from Chhattisgarh."
+    },
+    {
+      "id": "anukul-roy",
+      "name": "Anukul Roy",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 22,
+        "form": 56,
+        "batAvg": 14.5,
+        "strikeRate": 128,
+        "bowlAvg": 31,
+        "economy": 7.9
+      },
+      "prevPrice": 40,
+      "prevTeam": "KKR"
+    },
+    {
+      "id": "shubham-dubey",
+      "name": "Shubham Dubey",
+      "role": "BAT",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 19,
+        "form": 56,
+        "batAvg": 23,
+        "strikeRate": 155
+      },
+      "prevPrice": 80,
+      "prevTeam": "RR"
+    },
+    {
+      "id": "shahrukh-khan",
+      "name": "Shahrukh Khan",
+      "role": "BAT",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 57,
+        "form": 56,
+        "batAvg": 20.5,
+        "strikeRate": 146
+      },
+      "prevPrice": 400,
+      "released": true,
+      "prevTeam": "GT",
+      "photo": "photos/shahrukh-khan.webp",
+      "photoCredit": "Dee03, CC BY-SA 4.0, via Wikimedia Commons"
+    },
+    {
+      "id": "satyanarayana-raju",
+      "name": "Satyanarayana Raju",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 2,
+        "form": 56,
+        "bowlAvg": 17.5,
+        "economy": 8.2
+      },
+      "note": "Leading wicket-taker of the 2026 Syed Mushtaq Ali Trophy."
+    },
+    {
+      "id": "atharva-taide",
+      "name": "Atharva Taide",
+      "role": "BAT",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 13,
+        "form": 55,
+        "batAvg": 25,
+        "strikeRate": 138
+      }
+    },
+    {
+      "id": "prashant-veer",
+      "name": "Prashant Veer",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 8,
+        "form": 54,
+        "batAvg": 19,
+        "strikeRate": 143,
+        "bowlAvg": 34,
+        "economy": 8.8
+      },
+      "prevPrice": 1420,
+      "released": true,
+      "prevTeam": "CSK"
+    },
+    {
+      "id": "dian-forrester",
+      "name": "Dian Forrester",
+      "role": "AR",
+      "country": "South Africa",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 75,
+      "stats": {
+        "matches": 2,
+        "form": 54,
+        "batAvg": 25,
+        "strikeRate": 148,
+        "bowlAvg": 32,
+        "economy": 9
+      },
+      "prevPrice": 75,
+      "released": true,
+      "prevTeam": "CSK"
+    },
+    {
+      "id": "manish-pandey",
+      "name": "Manish Pandey",
+      "role": "BAT",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 75,
+      "stats": {
+        "matches": 176,
+        "form": 54,
+        "batAvg": 29.3,
+        "strikeRate": 121
+      },
+      "prevPrice": 75,
+      "prevTeam": "KKR",
+      "photo": "photos/manish-pandey.webp",
+      "photoCredit": "Kolkata Knight Riders - Official, CC BY 3.0, via Wikimedia Commons"
+    },
+    {
+      "id": "umran-malik",
+      "name": "Umran Malik",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 75,
+      "stats": {
+        "matches": 27,
+        "form": 54,
+        "bowlAvg": 27,
+        "economy": 9.4
+      },
+      "prevPrice": 75,
+      "released": true,
+      "prevTeam": "KKR",
+      "note": "Among the fastest bowlers the league has recorded.",
+      "photo": "photos/umran-malik.webp",
+      "photoCredit": "Gorav Sharma, CC BY-SA 4.0, via Wikimedia Commons"
+    },
+    {
+      "id": "manimaran-siddharth",
+      "name": "Manimaran Siddharth",
+      "role": "SPIN",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 10,
+        "form": 54,
+        "bowlAvg": 31,
+        "economy": 8.3
+      },
+      "prevPrice": 75,
+      "prevTeam": "RR"
+    },
+    {
+      "id": "ravi-singh",
+      "name": "Ravi Singh",
+      "role": "WK",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 2,
+        "form": 54,
+        "batAvg": 27,
+        "strikeRate": 159
+      },
+      "prevPrice": 95,
+      "released": true,
+      "prevTeam": "RR"
+    },
+    {
+      "id": "arshad-khan",
+      "name": "Arshad Khan",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 28,
+        "form": 54,
+        "batAvg": 14.5,
+        "strikeRate": 129,
+        "bowlAvg": 36,
+        "economy": 9.8
+      },
+      "prevPrice": 130,
+      "prevTeam": "GT"
+    },
+    {
+      "id": "zeeshan-ansari",
+      "name": "Zeeshan Ansari",
+      "role": "SPIN",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 14,
+        "form": 54,
+        "bowlAvg": 37,
+        "economy": 9.7
+      },
+      "prevPrice": 40,
+      "prevTeam": "DC"
+    },
+    {
+      "id": "david-wiese",
+      "name": "David Wiese",
+      "role": "AR",
+      "country": "South Africa",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 150,
+      "stats": {
+        "matches": 18,
+        "form": 54,
+        "batAvg": 21,
+        "strikeRate": 144,
+        "bowlAvg": 28,
+        "economy": 8.7
+      },
+      "photo": "photos/david-wiese.webp",
+      "photoCredit": "NAPARAZZI, CC BY-SA 2.0, via Wikimedia Commons"
+    },
+    {
+      "id": "arab-gul",
+      "name": "Arab Gul",
+      "role": "SPIN",
+      "country": "Afghanistan",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 75,
+      "stats": {
+        "matches": 0,
+        "form": 54,
+        "bowlAvg": 22,
+        "economy": 7.3
+      }
+    },
+    {
+      "id": "jj-basson",
+      "name": "JJ Basson",
+      "role": "FAST",
+      "country": "South Africa",
+      "overseas": true,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 0,
+        "form": 54,
+        "bowlAvg": 24,
+        "economy": 8.4
+      }
+    },
+    {
+      "id": "gurjapneet-singh",
+      "name": "Gurjapneet Singh",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 6,
+        "form": 53,
+        "bowlAvg": 30,
+        "economy": 9.4
+      },
+      "prevPrice": 220,
+      "prevTeam": "CSK"
+    },
+    {
+      "id": "shivang-kumar",
+      "name": "Shivang Kumar",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 8,
+        "form": 53,
+        "batAvg": 18,
+        "strikeRate": 134,
+        "bowlAvg": 27,
+        "economy": 8.6
+      },
+      "prevPrice": 30,
+      "prevTeam": "SRH"
+    },
+    {
+      "id": "yash-raj-punja",
+      "name": "Yash Raj Punja",
+      "role": "SPIN",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 7,
+        "form": 53,
+        "bowlAvg": 26,
+        "economy": 8.4
+      },
+      "prevPrice": 30,
+      "prevTeam": "RR"
+    },
+    {
+      "id": "brijesh-sharma",
+      "name": "Brijesh Sharma",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 8,
+        "form": 53,
+        "bowlAvg": 28,
+        "economy": 9.2
+      },
+      "prevPrice": 30,
+      "prevTeam": "RR"
+    },
+    {
+      "id": "vignesh-puthur",
+      "name": "Vignesh Puthur",
+      "role": "SPIN",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 6,
+        "form": 53,
+        "bowlAvg": 22,
+        "economy": 9
+      },
+      "prevPrice": 30,
+      "released": true,
+      "prevTeam": "RR",
+      "note": "Left-arm wrist spin."
+    },
+    {
+      "id": "kumar-kushagra",
+      "name": "Kumar Kushagra",
+      "role": "WK",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 6,
+        "form": 53,
+        "batAvg": 26,
+        "strikeRate": 137
+      },
+      "prevPrice": 65,
+      "prevTeam": "GT"
+    },
+    {
+      "id": "nishant-sindhu",
+      "name": "Nishant Sindhu",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 3,
+        "form": 53,
+        "batAvg": 28,
+        "strikeRate": 139,
+        "bowlAvg": 26,
+        "economy": 7.5
+      },
+      "prevPrice": 30,
+      "prevTeam": "GT"
+    },
+    {
+      "id": "sukhdeep-singh-bajwa",
+      "name": "Sukhdeep Singh Bajwa",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 0,
+        "form": 53,
+        "bowlAvg": 21,
+        "economy": 8.1
+      }
+    },
+    {
+      "id": "tanush-kotian",
+      "name": "Tanush Kotian",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 1,
+        "form": 53,
+        "batAvg": 23,
+        "strikeRate": 134,
+        "bowlAvg": 26,
+        "economy": 7.4
+      }
+    },
+    {
+      "id": "mangesh-yadav",
+      "name": "Mangesh Yadav",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 5,
+        "form": 52,
+        "bowlAvg": 29,
+        "economy": 9.6
+      },
+      "prevPrice": 520,
+      "released": true,
+      "prevTeam": "RCB"
+    },
+    {
+      "id": "shivam-mavi",
+      "name": "Shivam Mavi",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 75,
+      "stats": {
+        "matches": 32,
+        "form": 52,
+        "bowlAvg": 31.4,
+        "economy": 8.7
+      },
+      "prevPrice": 75,
+      "released": true,
+      "prevTeam": "SRH"
+    },
+    {
+      "id": "vishnu-vinod",
+      "name": "Vishnu Vinod",
+      "role": "WK",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 8,
+        "form": 52,
+        "batAvg": 21,
+        "strikeRate": 145
+      },
+      "prevPrice": 95,
+      "prevTeam": "PBKS"
+    },
+    {
+      "id": "musheer-khan",
+      "name": "Musheer Khan",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 3,
+        "form": 52,
+        "batAvg": 26,
+        "strikeRate": 133,
+        "bowlAvg": 28,
+        "economy": 7.6
+      },
+      "prevPrice": 30,
+      "prevTeam": "PBKS"
+    },
+    {
+      "id": "umesh-yadav",
+      "name": "Umesh Yadav",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 100,
+      "stats": {
+        "matches": 148,
+        "form": 52,
+        "bowlAvg": 30,
+        "economy": 8.5
+      },
+      "photo": "photos/umesh-yadav.webp",
+      "photoCredit": "Dee03, CC BY-SA 3.0, via Wikimedia Commons"
+    },
+    {
+      "id": "mohammed-azharuddeen",
+      "name": "Mohammed Azharuddeen",
+      "role": "WK",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 0,
+        "form": 52,
+        "batAvg": 28,
+        "strikeRate": 151
+      }
+    },
+    {
+      "id": "kuldeep-sen",
+      "name": "Kuldeep Sen",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 75,
+      "stats": {
+        "matches": 12,
+        "form": 51,
+        "bowlAvg": 30.5,
+        "economy": 9.8
+      },
+      "prevPrice": 75,
+      "released": true,
+      "prevTeam": "RR"
+    },
+    {
+      "id": "himmat-singh",
+      "name": "Himmat Singh",
+      "role": "BAT",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 9,
+        "form": 51,
+        "batAvg": 24,
+        "strikeRate": 137
+      },
+      "prevPrice": 30,
+      "prevTeam": "LSG",
+      "released": true
+    },
+    {
+      "id": "abhinav-manohar",
+      "name": "Abhinav Manohar",
+      "role": "BAT",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 27,
+        "form": 51,
+        "batAvg": 17.5,
+        "strikeRate": 131
+      }
+    },
+    {
+      "id": "kartik-chadha",
+      "name": "Kartik Chadha",
+      "role": "SPIN",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 0,
+        "form": 51,
+        "bowlAvg": 23,
+        "economy": 7.4
+      }
+    },
+    {
+      "id": "raj-limbani",
+      "name": "Raj Limbani",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 0,
+        "form": 51,
+        "bowlAvg": 23,
+        "economy": 8
+      }
+    },
+    {
+      "id": "mukesh-choudhary",
+      "name": "Mukesh Choudhary",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 17,
+        "form": 50,
+        "bowlAvg": 27.5,
+        "economy": 9.4
+      },
+      "prevPrice": 30,
+      "prevTeam": "CSK"
+    },
+    {
+      "id": "akash-madhwal",
+      "name": "Akash Madhwal",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 18,
+        "form": 50,
+        "bowlAvg": 26.5,
+        "economy": 9.6
+      },
+      "prevPrice": 30,
+      "released": true,
+      "prevTeam": "CSK"
+    },
+    {
+      "id": "danish-malewar",
+      "name": "Danish Malewar",
+      "role": "BAT",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 3,
+        "form": 50,
+        "batAvg": 28,
+        "strikeRate": 136
+      },
+      "prevPrice": 30,
+      "released": true,
+      "prevTeam": "MI"
+    },
+    {
+      "id": "abhinandan-singh",
+      "name": "Abhinandan Singh",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 4,
+        "form": 50,
+        "bowlAvg": 27,
+        "economy": 9.1
+      },
+      "prevPrice": 30,
+      "prevTeam": "RCB"
+    },
+    {
+      "id": "kanishk-chouhan",
+      "name": "Kanishk Chouhan",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 2,
+        "form": 50,
+        "batAvg": 22,
+        "strikeRate": 138,
+        "bowlAvg": 29,
+        "economy": 7.9
+      },
+      "prevPrice": 30,
+      "prevTeam": "RCB"
+    },
+    {
+      "id": "sushant-mishra",
+      "name": "Sushant Mishra",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 3,
+        "form": 50,
+        "bowlAvg": 27,
+        "economy": 9
+      },
+      "prevPrice": 90,
+      "prevTeam": "RR"
+    },
+    {
+      "id": "aman-rao",
+      "name": "Aman Rao",
+      "role": "BAT",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 1,
+        "form": 50,
+        "batAvg": 29,
+        "strikeRate": 158
+      },
+      "prevPrice": 30,
+      "prevTeam": "RR"
+    },
+    {
+      "id": "jayant-yadav",
+      "name": "Jayant Yadav",
+      "role": "SPIN",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 75,
+      "stats": {
+        "matches": 22,
+        "form": 50,
+        "bowlAvg": 38,
+        "economy": 7.6
+      },
+      "prevPrice": 75,
+      "prevTeam": "GT"
+    },
+    {
+      "id": "anuj-rawat",
+      "name": "Anuj Rawat",
+      "role": "WK",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 25,
+        "form": 50,
+        "batAvg": 18.5,
+        "strikeRate": 119
+      },
+      "prevPrice": 30,
+      "prevTeam": "GT"
+    },
+    {
+      "id": "tripurana-vijay",
+      "name": "Tripurana Vijay",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 6,
+        "form": 50,
+        "batAvg": 17,
+        "strikeRate": 131,
+        "bowlAvg": 27,
+        "economy": 7.9
+      },
+      "prevPrice": 30,
+      "prevTeam": "DC"
+    },
+    {
+      "id": "sahil-parakh",
+      "name": "Sahil Parakh",
+      "role": "BAT",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 1,
+        "form": 50,
+        "batAvg": 28,
+        "strikeRate": 147
+      },
+      "prevPrice": 30,
+      "released": true,
+      "prevTeam": "DC"
+    },
+    {
+      "id": "raghu-sharma",
+      "name": "Raghu Sharma",
+      "role": "SPIN",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 6,
+        "form": 49,
+        "bowlAvg": 29,
+        "economy": 8.2
+      },
+      "prevPrice": 30,
+      "prevTeam": "MI"
+    },
+    {
+      "id": "vihaan-malhotra",
+      "name": "Vihaan Malhotra",
+      "role": "BAT",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 0,
+        "form": 49,
+        "batAvg": 29,
+        "strikeRate": 134
+      },
+      "prevPrice": 30,
+      "released": true,
+      "prevTeam": "RCB"
+    },
+    {
+      "id": "prashant-solanki",
+      "name": "Prashant Solanki",
+      "role": "SPIN",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 5,
+        "form": 49,
+        "bowlAvg": 27,
+        "economy": 7.7
+      },
+      "prevPrice": 30,
+      "prevTeam": "KKR"
+    },
+    {
+      "id": "akash-singh",
+      "name": "Akash Singh",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 11,
+        "form": 49,
+        "bowlAvg": 38,
+        "economy": 9.7
+      },
+      "prevPrice": 30,
+      "prevTeam": "LSG"
+    },
+    {
+      "id": "naman-tiwari",
+      "name": "Naman Tiwari",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 2,
+        "form": 49,
+        "bowlAvg": 27,
+        "economy": 9.4
+      },
+      "prevPrice": 100,
+      "released": true,
+      "prevTeam": "LSG"
+    },
+    {
+      "id": "madhav-tiwari",
+      "name": "Madhav Tiwari",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 5,
+        "form": 49,
+        "batAvg": 19,
+        "strikeRate": 138,
+        "bowlAvg": 32,
+        "economy": 9.7
+      },
+      "prevPrice": 40,
+      "prevTeam": "DC"
+    },
+    {
+      "id": "deepak-hooda",
+      "name": "Deepak Hooda",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 75,
+      "stats": {
+        "matches": 125,
+        "form": 49,
+        "batAvg": 18.5,
+        "strikeRate": 129,
+        "bowlAvg": 45,
+        "economy": 8.6
+      }
+    },
+    {
+      "id": "jhathavedh-subramanyan",
+      "name": "Jhathavedh Subramanyan",
+      "role": "SPIN",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 0,
+        "form": 49,
+        "bowlAvg": 25,
+        "economy": 7.4
+      }
+    },
+    {
+      "id": "ramakrishna-ghosh",
+      "name": "Ramakrishna Ghosh",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 3,
+        "form": 48,
+        "batAvg": 19,
+        "strikeRate": 135,
+        "bowlAvg": 29,
+        "economy": 8.9
+      },
+      "prevPrice": 30,
+      "prevTeam": "CSK"
+    },
+    {
+      "id": "raj-angad-bawa",
+      "name": "Raj Angad Bawa",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 9,
+        "form": 48,
+        "batAvg": 16.5,
+        "strikeRate": 128,
+        "bowlAvg": 34,
+        "economy": 9.3
+      },
+      "prevPrice": 30,
+      "prevTeam": "MI"
+    },
+    {
+      "id": "atharva-ankolekar",
+      "name": "Atharva Ankolekar",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 3,
+        "form": 48,
+        "batAvg": 22,
+        "strikeRate": 134,
+        "bowlAvg": 25,
+        "economy": 7.4
+      },
+      "prevPrice": 30,
+      "released": true,
+      "prevTeam": "MI"
+    },
+    {
+      "id": "mayank-markande",
+      "name": "Mayank Markande",
+      "role": "SPIN",
+      "country": "India",
+      "overseas": false,
+      "capped": true,
+      "basePrice": 30,
+      "stats": {
+        "matches": 38,
+        "form": 48,
+        "bowlAvg": 29.5,
+        "economy": 8.9
+      },
+      "prevPrice": 30,
+      "released": true,
+      "prevTeam": "MI"
+    },
+    {
+      "id": "vicky-ostwal",
+      "name": "Vicky Ostwal",
+      "role": "SPIN",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 3,
+        "form": 48,
+        "bowlAvg": 28,
+        "economy": 7.4
+      },
+      "prevPrice": 30,
+      "prevTeam": "RCB"
+    },
+    {
+      "id": "saurabh-dubey",
+      "name": "Saurabh Dubey",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 4,
+        "form": 48,
+        "bowlAvg": 28,
+        "economy": 8.9
+      },
+      "prevPrice": 30,
+      "prevTeam": "KKR"
+    },
+    {
+      "id": "yudhvir-singh-charak",
+      "name": "Yudhvir Singh Charak",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 14,
+        "form": 48,
+        "bowlAvg": 31,
+        "economy": 9.6
+      },
+      "prevPrice": 35,
+      "released": true,
+      "prevTeam": "RR"
+    },
+    {
+      "id": "harnoor-singh",
+      "name": "Harnoor Singh",
+      "role": "BAT",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 1,
+        "form": 48,
+        "batAvg": 31,
+        "strikeRate": 131
+      },
+      "prevPrice": 30,
+      "prevTeam": "PBKS"
+    },
+    {
+      "id": "arshin-kulkarni",
+      "name": "Arshin Kulkarni",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 4,
+        "form": 48,
+        "batAvg": 22,
+        "strikeRate": 133,
+        "bowlAvg": 34,
+        "economy": 9.1
+      },
+      "prevPrice": 30,
+      "prevTeam": "LSG"
+    },
+    {
+      "id": "manvanth-kumar",
+      "name": "Manvanth Kumar",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 0,
+        "form": 48,
+        "batAvg": 21,
+        "strikeRate": 143,
+        "bowlAvg": 26,
+        "economy": 8.9
+      }
+    },
+    {
+      "id": "sairaj-patil",
+      "name": "Sairaj Patil",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 0,
+        "form": 48,
+        "batAvg": 23,
+        "strikeRate": 157,
+        "bowlAvg": 30,
+        "economy": 9.2
+      }
+    },
+    {
+      "id": "yash-rathod",
+      "name": "Yash Rathod",
+      "role": "BAT",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 0,
+        "form": 48,
+        "batAvg": 31,
+        "strikeRate": 130
+      }
+    },
+    {
+      "id": "shreyas-gopal",
+      "name": "Shreyas Gopal",
+      "role": "SPIN",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 52,
+        "form": 47,
+        "bowlAvg": 26.8,
+        "economy": 8.2
+      },
+      "prevPrice": 30,
+      "prevTeam": "CSK",
+      "photo": "photos/shreyas-gopal.webp",
+      "photoCredit": "CRICKETNEXT, CC BY 3.0, via Wikimedia Commons"
+    },
+    {
+      "id": "mahipal-lomror",
+      "name": "Mahipal Lomror",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 50,
+      "stats": {
+        "matches": 40,
+        "form": 47,
+        "batAvg": 18.5,
+        "strikeRate": 139,
+        "bowlAvg": 45,
+        "economy": 9.1
+      },
+      "prevPrice": 50,
+      "released": true,
+      "prevTeam": "MI"
+    },
+    {
+      "id": "sarthak-ranjan",
+      "name": "Sarthak Ranjan",
+      "role": "BAT",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 2,
+        "form": 47,
+        "batAvg": 28,
+        "strikeRate": 139
+      },
+      "prevPrice": 30,
+      "prevTeam": "KKR"
+    },
+    {
+      "id": "krains-fuletra",
+      "name": "Krains Fuletra",
+      "role": "SPIN",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 1,
+        "form": 47,
+        "bowlAvg": 27,
+        "economy": 7.6
+      },
+      "prevPrice": 30,
+      "prevTeam": "SRH"
+    },
+    {
+      "id": "arjun-tendulkar",
+      "name": "Arjun Tendulkar",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 7,
+        "form": 47,
+        "bowlAvg": 36,
+        "economy": 9.4
+      },
+      "prevPrice": 30,
+      "prevTeam": "LSG"
+    },
+    {
+      "id": "rs-ambrish",
+      "name": "RS Ambrish",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 0,
+        "form": 47,
+        "batAvg": 23,
+        "strikeRate": 129,
+        "bowlAvg": 27,
+        "economy": 8
+      }
+    },
+    {
+      "id": "ashwin-hebbar",
+      "name": "Ashwin Hebbar",
+      "role": "BAT",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 1,
+        "form": 47,
+        "batAvg": 29,
+        "strikeRate": 139
+      }
+    },
+    {
+      "id": "abhilash-shetty",
+      "name": "Abhilash Shetty",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 0,
+        "form": 47,
+        "bowlAvg": 25,
+        "economy": 8.4
+      }
+    },
+    {
+      "id": "mayank-rawat",
+      "name": "Mayank Rawat",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 2,
+        "form": 46,
+        "batAvg": 24,
+        "strikeRate": 146,
+        "bowlAvg": 31,
+        "economy": 8.1
+      },
+      "prevPrice": 30,
+      "released": true,
+      "prevTeam": "MI"
+    },
+    {
+      "id": "robin-minz",
+      "name": "Robin Minz",
+      "role": "WK",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 5,
+        "form": 46,
+        "batAvg": 18,
+        "strikeRate": 147
+      },
+      "prevPrice": 65,
+      "released": true,
+      "prevTeam": "MI"
+    },
+    {
+      "id": "swapnil-singh",
+      "name": "Swapnil Singh",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 16,
+        "form": 46,
+        "batAvg": 14,
+        "strikeRate": 118,
+        "bowlAvg": 33,
+        "economy": 8.8
+      },
+      "prevPrice": 50,
+      "released": true,
+      "prevTeam": "RCB"
+    },
+    {
+      "id": "onkar-tarmale",
+      "name": "Onkar Tarmale",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 1,
+        "form": 46,
+        "bowlAvg": 26,
+        "economy": 8.9
+      },
+      "prevPrice": 30,
+      "released": true,
+      "prevTeam": "SRH"
+    },
+    {
+      "id": "harsh-tyagi",
+      "name": "Harsh Tyagi",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 0,
+        "form": 46,
+        "batAvg": 18,
+        "strikeRate": 126,
+        "bowlAvg": 26,
+        "economy": 7.1
+      }
+    },
+    {
+      "id": "badal-rawat",
+      "name": "Badal Rawat",
+      "role": "SPIN",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 0,
+        "form": 46,
+        "bowlAvg": 24,
+        "economy": 7.7
+      }
+    },
+    {
+      "id": "mohammed-izhar",
+      "name": "Mohammed Izhar",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 2,
+        "form": 45,
+        "bowlAvg": 27,
+        "economy": 8.8
+      },
+      "prevPrice": 30,
+      "released": true,
+      "prevTeam": "MI"
+    },
+    {
+      "id": "krish-bhagat",
+      "name": "Krish Bhagat",
+      "role": "BAT",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 1,
+        "form": 45,
+        "batAvg": 25,
+        "strikeRate": 141
+      },
+      "prevPrice": 30,
+      "released": true,
+      "prevTeam": "MI"
+    },
+    {
+      "id": "pravin-dubey",
+      "name": "Pravin Dubey",
+      "role": "SPIN",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 6,
+        "form": 45,
+        "bowlAvg": 32,
+        "economy": 8
+      },
+      "prevPrice": 30,
+      "released": true,
+      "prevTeam": "PBKS"
+    },
+    {
+      "id": "divyansh-joshi",
+      "name": "Divyansh Joshi",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 0,
+        "form": 45,
+        "batAvg": 22,
+        "strikeRate": 138,
+        "bowlAvg": 29,
+        "economy": 8.4
+      }
+    },
+    {
+      "id": "kartik-yadav",
+      "name": "Kartik Yadav",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 0,
+        "form": 45,
+        "batAvg": 18,
+        "strikeRate": 127,
+        "bowlAvg": 25,
+        "economy": 7.5
+      }
+    },
+    {
+      "id": "md-kounain-quraishi",
+      "name": "Md Kounain Quraishi",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 0,
+        "form": 45,
+        "batAvg": 20,
+        "strikeRate": 136,
+        "bowlAvg": 26,
+        "economy": 7.9
+      }
+    },
+    {
+      "id": "pukhraj-mann",
+      "name": "Pukhraj Mann",
+      "role": "BAT",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 0,
+        "form": 45,
+        "batAvg": 28,
+        "strikeRate": 137
+      }
+    },
+    {
+      "id": "kodimela-himateja",
+      "name": "Kodimela Himateja",
+      "role": "BAT",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 0,
+        "form": 45,
+        "batAvg": 29,
+        "strikeRate": 133
+      }
+    },
+    {
+      "id": "sdnv-prasad",
+      "name": "SDNV Prasad",
+      "role": "WK",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 0,
+        "form": 45,
+        "batAvg": 27,
+        "strikeRate": 145
+      }
+    },
+    {
+      "id": "navpreet-singh",
+      "name": "Navpreet Singh",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 0,
+        "form": 45,
+        "bowlAvg": 25,
+        "economy": 8.5
+      }
+    },
+    {
+      "id": "daksh-kamra",
+      "name": "Daksh Kamra",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 1,
+        "form": 44,
+        "batAvg": 21,
+        "strikeRate": 136,
+        "bowlAvg": 28,
+        "economy": 7.8
+      },
+      "prevPrice": 30,
+      "released": true,
+      "prevTeam": "KKR"
+    },
+    {
+      "id": "vishal-nishad",
+      "name": "Vishal Nishad",
+      "role": "SPIN",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 1,
+        "form": 44,
+        "bowlAvg": 27,
+        "economy": 8.1
+      },
+      "prevPrice": 30,
+      "released": true,
+      "prevTeam": "PBKS"
+    },
+    {
+      "id": "rohan-rana",
+      "name": "Rohan Rana",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 0,
+        "form": 44,
+        "batAvg": 22,
+        "strikeRate": 140,
+        "bowlAvg": 29,
+        "economy": 8.6
+      }
+    },
+    {
+      "id": "rahul-kumar",
+      "name": "Rahul Kumar",
+      "role": "BAT",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 0,
+        "form": 44,
+        "batAvg": 27,
+        "strikeRate": 141
+      }
+    },
+    {
+      "id": "pratyush-kumar",
+      "name": "Pratyush Kumar",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 0,
+        "form": 44,
+        "bowlAvg": 26,
+        "economy": 8.6
+      }
+    },
+    {
+      "id": "vivek-shelar",
+      "name": "Vivek Shelar",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 0,
+        "form": 44,
+        "bowlAvg": 27,
+        "economy": 8.7
+      }
+    },
+    {
+      "id": "aman-khan",
+      "name": "Aman Khan",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 15,
+        "form": 43,
+        "batAvg": 15.5,
+        "strikeRate": 122,
+        "bowlAvg": 38,
+        "economy": 9.8
+      },
+      "prevPrice": 40,
+      "released": true,
+      "prevTeam": "CSK"
+    },
+    {
+      "id": "aryaman-singh",
+      "name": "Aryaman Singh",
+      "role": "BAT",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 0,
+        "form": 43,
+        "batAvg": 27,
+        "strikeRate": 142
+      }
+    },
+    {
+      "id": "emanjot-singh-chahal",
+      "name": "Emanjot Singh Chahal",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {},
+      "prevTeam": "RR",
+      "prevPrice": 30,
+      "released": true
+    },
+    {
+      "id": "sineth-jayawardena",
+      "name": "Sineth Jayawardena",
+      "role": "BAT",
+      "country": "Sri Lanka",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 75,
+      "stats": {
+        "matches": 0,
+        "form": 60,
+        "batAvg": 22,
+        "strikeRate": 128
+      }
+    },
+    {
+      "id": "shamar-springer",
+      "name": "Shamar Springer",
+      "role": "AR",
+      "country": "West Indies",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 75,
+      "stats": {
+        "matches": 0,
+        "form": 63,
+        "batAvg": 15,
+        "strikeRate": 109,
+        "bowlAvg": 24.6,
+        "economy": 9.3
+      }
+    },
+    {
+      "id": "yash-dhull",
+      "name": "Yash Dhull",
+      "role": "BAT",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 4,
+        "form": 58,
+        "batAvg": 42.6,
+        "strikeRate": 128
+      },
+      "note": "Captained India to the 2022 Under-19 World Cup title."
+    },
+    {
+      "id": "m-hemanth-reddy",
+      "name": "M Hemanth Reddy",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 0,
+        "form": 50,
+        "batAvg": 22,
+        "strikeRate": 130,
+        "bowlAvg": 30,
+        "economy": 8.2
+      }
+    },
+    {
+      "id": "khilan-patel",
+      "name": "Khilan Patel",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 0,
+        "form": 51,
+        "batAvg": 15,
+        "strikeRate": 115,
+        "bowlAvg": 24,
+        "economy": 7.2
+      }
+    },
+    {
+      "id": "bipin-saurabh",
+      "name": "Bipin Saurabh",
+      "role": "WK",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 0,
+        "form": 51,
+        "batAvg": 24,
+        "strikeRate": 135
+      }
+    },
+    {
+      "id": "yashvardhan-dalal",
+      "name": "Yashvardhan Dalal",
+      "role": "WK",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 0,
+        "form": 52,
+        "batAvg": 26,
+        "strikeRate": 138
+      }
+    },
+    {
+      "id": "money-grewal",
+      "name": "Money Grewal",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 0,
+        "form": 51,
+        "bowlAvg": 26,
+        "economy": 8.4
+      }
+    },
+    {
+      "id": "satvik-deswal",
+      "name": "Satvik Deswal",
+      "role": "SPIN",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 0,
+        "form": 50,
+        "bowlAvg": 25,
+        "economy": 7.8
+      },
+      "note": "Left-arm wrist spin."
+    },
+    {
+      "id": "shivam-shukla",
+      "name": "Shivam Shukla",
+      "role": "SPIN",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 0,
+        "form": 55,
+        "bowlAvg": 17.5,
+        "economy": 6.8
+      }
+    },
+    {
+      "id": "kumar-kartikeya",
+      "name": "Kumar Kartikeya",
+      "role": "SPIN",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 16,
+        "form": 58,
+        "bowlAvg": 23.6,
+        "economy": 7.1
+      },
+      "note": "Left-arm spin; has played the league for two teams."
+    },
+    {
+      "id": "gurdeep-singh-sodhi",
+      "name": "Gurdeep Singh Sodhi",
+      "role": "SPIN",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 0,
+        "form": 49,
+        "bowlAvg": 26,
+        "economy": 7.6
+      }
+    },
+    {
+      "id": "keemo-paul",
+      "name": "Keemo Paul",
+      "role": "AR",
+      "country": "West Indies",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 150,
+      "stats": {
+        "matches": 8,
+        "form": 64,
+        "batAvg": 16.8,
+        "strikeRate": 125,
+        "bowlAvg": 30.9,
+        "economy": 9.5
+      }
+    },
+    {
+      "id": "wiaan-mulder",
+      "name": "Wiaan Mulder",
+      "role": "AR",
+      "country": "South Africa",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 200,
+      "stats": {
+        "matches": 1,
+        "form": 69,
+        "batAvg": 24.5,
+        "strikeRate": 131,
+        "bowlAvg": 29.3,
+        "economy": 8.8
+      },
+      "note": "Scored 367 not out in a Test in 2025."
+    },
+    {
+      "id": "harvik-desai",
+      "name": "Harvik Desai",
+      "role": "WK",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 0,
+        "form": 57,
+        "batAvg": 29.3,
+        "strikeRate": 139
+      }
+    },
+    {
+      "id": "harsh-raj",
+      "name": "Harsh Raj",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 0,
+        "form": 49,
+        "bowlAvg": 28,
+        "economy": 8.5
+      }
+    },
+    {
+      "id": "safvan-patel",
+      "name": "Safvan Patel",
+      "role": "FAST",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 0,
+        "form": 53,
+        "bowlAvg": 27,
+        "economy": 8.6
+      },
+      "note": "Left-arm seam."
+    },
+    {
+      "id": "mohit-rathee",
+      "name": "Mohit Rathee",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 1,
+        "form": 51,
+        "batAvg": 10.6,
+        "strikeRate": 119,
+        "bowlAvg": 34,
+        "economy": 8.4
+      },
+      "note": "Leg-spin all-rounder."
+    },
+    {
+      "id": "rahul-bhutra",
+      "name": "Rahul Bhutra",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 0,
+        "form": 52,
+        "batAvg": 14,
+        "strikeRate": 115,
+        "bowlAvg": 20,
+        "economy": 7
+      }
+    },
+    {
+      "id": "nqobani-mokoena",
+      "name": "Nqobani Mokoena",
+      "role": "FAST",
+      "country": "South Africa",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 75,
+      "stats": {
+        "matches": 0,
+        "form": 61,
+        "bowlAvg": 27.9,
+        "economy": 9.4
+      }
+    },
+    {
+      "id": "ottniel-baartman",
+      "name": "Ottniel Baartman",
+      "role": "FAST",
+      "country": "South Africa",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 100,
+      "stats": {
+        "matches": 0,
+        "form": 72,
+        "bowlAvg": 17.5,
+        "economy": 7.5
+      },
+      "note": "More than 180 Twenty20 wickets."
+    },
+    {
+      "id": "arjun-rajput",
+      "name": "Arjun Rajput",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 0,
+        "form": 50,
+        "batAvg": 22,
+        "strikeRate": 128,
+        "bowlAvg": 28,
+        "economy": 7.8
+      }
+    },
+    {
+      "id": "billy-stanlake",
+      "name": "Billy Stanlake",
+      "role": "FAST",
+      "country": "Australia",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 125,
+      "stats": {
+        "matches": 6,
+        "form": 62,
+        "bowlAvg": 27,
+        "economy": 8.1
+      },
+      "note": "A fast bowler of 2.04 metres.",
+      "photo": "photos/billy-stanlake.webp",
+      "photoCredit": "www.davidmolloyphotography.com from Sydney, Australia, CC BY 2.0, via Wikimedia Commons"
+    },
+    {
+      "id": "aarya-desai",
+      "name": "Aarya Desai",
+      "role": "BAT",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 0,
+        "form": 55,
+        "batAvg": 34.1,
+        "strikeRate": 137
+      }
+    },
+    {
+      "id": "yash-kadam",
+      "name": "Yash Kadam",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 0,
+        "form": 49,
+        "batAvg": 20,
+        "strikeRate": 125,
+        "bowlAvg": 28,
+        "economy": 7.6
+      }
+    },
+    {
+      "id": "shamim-hossain",
+      "name": "Shamim Hossain",
+      "role": "BAT",
+      "country": "Bangladesh",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 75,
+      "stats": {
+        "matches": 0,
+        "form": 62,
+        "batAvg": 21.4,
+        "strikeRate": 136
+      },
+      "photo": "photos/shamim-hossain.webp",
+      "photoCredit": "DelwarHossain, CC BY-SA 4.0, via Wikimedia Commons"
+    },
+    {
+      "id": "hasan-mahmud",
+      "name": "Hasan Mahmud",
+      "role": "FAST",
+      "country": "Bangladesh",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 75,
+      "stats": {
+        "matches": 0,
+        "form": 64,
+        "bowlAvg": 24.9,
+        "economy": 7.8
+      },
+      "photo": "photos/hasan-mahmud.webp",
+      "photoCredit": "Press Information Department, Public domain, via Wikimedia Commons"
+    },
+    {
+      "id": "utkarsh-singh",
+      "name": "Utkarsh Singh",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 0,
+        "form": 55,
+        "batAvg": 22.6,
+        "strikeRate": 128,
+        "bowlAvg": 20.3,
+        "economy": 6.7
+      }
+    },
+    {
+      "id": "jordan-hermann",
+      "name": "Jordan Hermann",
+      "role": "BAT",
+      "country": "South Africa",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 75,
+      "stats": {
+        "matches": 0,
+        "form": 64,
+        "batAvg": 30,
+        "strikeRate": 135
+      }
+    },
+    {
+      "id": "pavan-rathnayake",
+      "name": "Pavan Rathnayake",
+      "role": "BAT",
+      "country": "Sri Lanka",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 75,
+      "stats": {
+        "matches": 0,
+        "form": 60,
+        "batAvg": 24,
+        "strikeRate": 130
+      }
+    },
+    {
+      "id": "towhid-hridoy",
+      "name": "Towhid Hridoy",
+      "role": "BAT",
+      "country": "Bangladesh",
+      "overseas": true,
+      "capped": true,
+      "basePrice": 75,
+      "stats": {
+        "matches": 0,
+        "form": 64,
+        "batAvg": 27,
+        "strikeRate": 128
+      },
+      "photo": "photos/towhid-hridoy.webp",
+      "photoCredit": "Niriho khoka, CC BY 4.0, via Wikimedia Commons"
+    },
+    {
+      "id": "aaryavir-sehwag",
+      "name": "Aaryavir Sehwag",
+      "role": "BAT",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 0,
+        "form": 51,
+        "batAvg": 25,
+        "strikeRate": 140
+      }
+    },
+    {
+      "id": "anmolpreet-singh",
+      "name": "Anmolpreet Singh",
+      "role": "BAT",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 9,
+        "form": 56,
+        "batAvg": 27.5,
+        "strikeRate": 139
+      }
+    },
+    {
+      "id": "ayush-vartak",
+      "name": "Ayush Vartak",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 0,
+        "form": 50,
+        "batAvg": 18,
+        "strikeRate": 125,
+        "bowlAvg": 26,
+        "economy": 7.8
+      }
+    },
+    {
+      "id": "aditya-raval",
+      "name": "Aditya Raval",
+      "role": "WK",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 0,
+        "form": 48,
+        "batAvg": 22,
+        "strikeRate": 130
+      }
+    },
+    {
+      "id": "anmol-sharma",
+      "name": "Anmol Sharma",
+      "role": "AR",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 0,
+        "form": 50,
+        "batAvg": 22,
+        "strikeRate": 135,
+        "bowlAvg": 30,
+        "economy": 8.4
+      }
+    },
+    {
+      "id": "s-sooraj-varma",
+      "name": "S Sooraj Varma",
+      "role": "BAT",
+      "country": "India",
+      "overseas": false,
+      "capped": false,
+      "basePrice": 30,
+      "stats": {
+        "matches": 0,
+        "form": 49,
+        "batAvg": 24,
+        "strikeRate": 130
+      }
+    }
+  ]
+}
