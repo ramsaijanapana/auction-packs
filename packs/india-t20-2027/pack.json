@@ -17,80 +17,80 @@
       "code": "CSK",
       "name": "Chennai Super Kings",
       "city": "Chennai",
-      "primary": "#0f6e6e",
-      "secondary": "#f2d9a0",
+      "primary": "#f9cd05",
+      "secondary": "#1f4fa3",
       "mark": "lighthouse"
     },
     {
       "code": "MI",
       "name": "Mumbai Indians",
       "city": "Mumbai",
-      "primary": "#8a3b12",
-      "secondary": "#f4e3c1",
+      "primary": "#0b4ea2",
+      "secondary": "#d1ab3e",
       "mark": "sealink"
     },
     {
       "code": "RCB",
       "name": "Royal Challengers Bengaluru",
       "city": "Bengaluru",
-      "primary": "#1f6b3a",
-      "secondary": "#f0c75e",
+      "primary": "#d11f2d",
+      "secondary": "#16213f",
       "mark": "leaves"
     },
     {
       "code": "KKR",
       "name": "Kolkata Knight Riders",
       "city": "Kolkata",
-      "primary": "#44546a",
-      "secondary": "#e0a458",
+      "primary": "#4b2a86",
+      "secondary": "#e6bd4b",
       "mark": "bridge"
     },
     {
       "code": "SRH",
       "name": "Sunrisers Hyderabad",
       "city": "Hyderabad",
-      "primary": "#2e4a8c",
-      "secondary": "#e8e4da",
+      "primary": "#f26522",
+      "secondary": "#1b1b1b",
       "mark": "pearl"
     },
     {
       "code": "RR",
       "name": "Rajasthan Royals",
       "city": "Jaipur",
-      "primary": "#7a2e24",
-      "secondary": "#f1d3b3",
+      "primary": "#e6398b",
+      "secondary": "#1d3f94",
       "mark": "fort"
     },
     {
       "code": "PBKS",
       "name": "Punjab Kings",
       "city": "Mullanpur",
-      "primary": "#8a6d0b",
-      "secondary": "#fff1c2",
+      "primary": "#dd1f2a",
+      "secondary": "#c9ccd2",
       "mark": "wheat"
     },
     {
       "code": "GT",
       "name": "Gujarat Titans",
       "city": "Ahmedabad",
-      "primary": "#2f6f5e",
-      "secondary": "#d9c6a0",
+      "primary": "#1b2a49",
+      "secondary": "#c9a45c",
       "mark": "stepwell"
     },
     {
       "code": "LSG",
       "name": "Lucknow Super Giants",
       "city": "Lucknow",
-      "primary": "#7d2b5c",
-      "secondary": "#f3c9dd",
+      "primary": "#b3123b",
+      "secondary": "#1c57b8",
       "mark": "flower"
     },
     {
       "code": "DC",
       "name": "Delhi Capitals",
       "city": "Delhi",
-      "primary": "#3d3f5c",
-      "secondary": "#c9d6ea",
+      "primary": "#17479e",
+      "secondary": "#dc2433",
       "mark": "arch"
     }
   ],
